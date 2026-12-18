@@ -25,7 +25,7 @@
     - 安装容器通过导入按钮，图形界面的启动已包含在内（如果容器支持）；
     - 软件内置AVNC和Termux:X11前端，你不需要额外安装软件；
     - 音频和麦克风转发；
-    - virglrenderer和turnip+zink图形加速...
+    - virglrenderer、turnip+zink（Adreno）和virgl+ANGLE/Vulkan（Mali）图形加速...
 6. 单软件才方便做到的功能！
     - 音频和VNC通过unix socket传输，不经过网络栈；
     - 通过saf文件管理器浏览容器文件；
@@ -54,7 +54,7 @@ apk安装包见[releases](https://github.com/Cateners/tiny_container/releases)�
 
 ## 编译
 
-克隆仓库后，在release页下载预编译库jniLibs.zip并解压到app/src/main/jniLibs/arm64-v8a，然后就可以正常在Android Studio打开项目编译了。  
+克隆仓库后，在release页下载预编译库jniLibs.zip并解压到app/src/main/jniLibs/arm64-v8a，再运行`python scripts/fetch_angle_libs.py`，从Termux的angle-android包中取得Mali GPU加速选项所需的ANGLE（Vulkan）库，然后就可以正常在Android Studio打开项目编译了。  
 如果要做到启动时自动安装容器的效果，可把容器重命名为rootfs.tar.zst并放到app/src/main/assets。  
 容器的信息，包括如何制作容器以及一些我已经制作好的容器在[此](https://github.com/tiny-computer/images)仓库。
 

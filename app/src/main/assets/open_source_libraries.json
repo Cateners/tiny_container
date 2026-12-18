@@ -196,6 +196,13 @@
         "url": "https://gitlab.freedesktop.org/virgl/virglrenderer"
     },
     {
+        "name": "ANGLE",
+        "author": "The ANGLE Project Authors",
+        "description": "OpenGL ES 转 Vulkan 的转换层，为 Mali GPU 加速提供渲染后端",
+        "license": "BSD-3",
+        "url": "https://chromium.googlesource.com/angle/angle"
+    },
+    {
         "name": "android-selinux",
         "author": "AOSP",
         "description": "Android SELinux 兼容库，为容器提供必要的 SELinux 接口",

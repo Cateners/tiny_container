@@ -298,6 +298,14 @@
     <string name="tc4_menu_battery_optimization">Disable Battery Optimization</string>
     <string name="tc4_menu_shortcuts">Shortcuts</string>
 
+    <!-- ==================== Mali GPU acceleration (container option) ==================== -->
+    <string name="tc4_mali_gpu_group_name">Mali GPU Acceleration</string>
+    <string name="tc4_mali_gpu_group_desc">For devices with an ARM Mali GPU (most MediaTek, Exynos, Unisoc and Google Tensor chips). Choose at most one of the following options, and do not enable it together with Virgl Acceleration or the Adreno options. Applications see OpenGL 4.1.</string>
+    <string name="tc4_mali_gpu_angle_name">Virgl + ANGLE (Vulkan)</string>
+    <string name="tc4_mali_gpu_angle_desc">Recommended. Renders through ANGLE on the Mali Vulkan driver, which avoids the texture and context errors some Mali OpenGL ES drivers have under Virgl.</string>
+    <string name="tc4_mali_gpu_gles_name">Virgl (system OpenGL ES)</string>
+    <string name="tc4_mali_gpu_gles_desc">Renders through the Mali OpenGL ES driver directly. Can be a little faster than ANGLE, but does not work correctly with some Mali drivers.</string>
+
     <!-- ==================== Non-translatable ==================== -->
     <string-array name="tc4_container_code_denylist" translatable="false">
         <item>^app.*$</item>

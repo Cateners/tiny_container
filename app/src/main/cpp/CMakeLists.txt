@@ -23,6 +23,11 @@ add_library(tiny_storage_jni SHARED tiny_storage_jni.c)
 target_link_libraries(tiny_storage_jni log)
 target_compile_options(tiny_storage_jni PRIVATE -Wall -Wextra -O2 -std=c11)
 
+# ── TinyAnglePreload (LD_PRELOAD for virgl_test_server → ANGLE/Vulkan) ──
+add_library(tiny_angle_preload SHARED tiny_angle_preload.c)
+target_link_libraries(tiny_angle_preload dl log)
+target_compile_options(tiny_angle_preload PRIVATE -Wall -Wextra -O2 -std=c11)
+
 
 
 
