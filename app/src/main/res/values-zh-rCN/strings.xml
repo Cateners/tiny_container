@@ -298,4 +298,12 @@
     <string name="tc4_menu_battery_optimization">关闭电池优化</string>
     <string name="tc4_menu_shortcuts">快捷方式</string>
 
+    <!-- ==================== Mali GPU acceleration (container option) ==================== -->
+    <string name="tc4_mali_gpu_group_name">Mali GPU 加速</string>
+    <string name="tc4_mali_gpu_group_desc">适用于使用 ARM Mali GPU 的设备（大多数联发科、Exynos、紫光展锐和 Google Tensor 芯片）。以下选项最多选择一个，且不要与 Virgl 加速或 Adreno 选项同时开启。应用程序将看到 OpenGL 4.1。</string>
+    <string name="tc4_mali_gpu_angle_name">Virgl + ANGLE（Vulkan）</string>
+    <string name="tc4_mali_gpu_angle_desc">推荐。通过 ANGLE 在 Mali 的 Vulkan 驱动上渲染，可避免部分 Mali OpenGL ES 驱动在 Virgl 下出现的纹理和上下文错误。</string>
+    <string name="tc4_mali_gpu_gles_name">Virgl（系统 OpenGL ES）</string>
+    <string name="tc4_mali_gpu_gles_desc">直接通过 Mali 的 OpenGL ES 驱动渲染。可能比 ANGLE 稍快，但在部分 Mali 驱动上无法正常工作。</string>
+
 </resources>

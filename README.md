@@ -25,7 +25,7 @@
     - Import containers via the import button, with graphical session startup included (if supported);
     - Built-in AVNC and Termux:X11 frontends — no extra app installation needed;
     - Audio and microphone forwarding;
-    - virglrenderer and turnip+zink graphics acceleration...
+    - virglrenderer, turnip+zink (Adreno) and virgl+ANGLE/Vulkan (Mali) graphics acceleration...
 6. Features only possible in a single app!
     - Audio and VNC transmitted over unix sockets, bypassing the network stack;
     - Browse container files via the SAF file manager;
@@ -54,7 +54,7 @@ APKs are available on the [releases](https://github.com/Cateners/tiny_container/
 
 ## Build
 
-After cloning the repository, download the prebuilt library jniLibs.zip from the releases page and extract it to app/src/main/jniLibs/arm64-v8a. Then you can open and build the project normally in Android Studio.  
+After cloning the repository, download the prebuilt library jniLibs.zip from the releases page and extract it to app/src/main/jniLibs/arm64-v8a. Then run `python scripts/fetch_angle_libs.py`, which adds the ANGLE (Vulkan) libraries used by the Mali GPU acceleration option from Termux's angle-android package. Then you can open and build the project normally in Android Studio.  
 For automatic container installation on first launch, rename your container to rootfs.tar.zst and place it in app/src/main/assets.  
 For container information, including how to make your own containers and some pre-built containers I've already prepared, check out [this](https://github.com/tiny-computer/images) repository.
 

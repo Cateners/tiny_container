@@ -34,6 +34,7 @@ import com.fct.tc4.TinyIpp
 import com.fct.tc4.TinyStorage
 import com.fct.tc4.ui.misc.ConfigManager
 import com.fct.tc4.ui.misc.Global
+import com.fct.tc4.ui.misc.MaliGpuOptions
 import com.fct.tc4.ui.misc.UpdateChecker
 import com.fct.tc4.ui.misc.UpdateResult
 import kotlinx.coroutines.Dispatchers
@@ -101,6 +102,10 @@ class ContainerMainViewModel(
                 return@launch
             }
             config = loaded
+            @Suppress("UNCHECKED_CAST")
+            if (MaliGpuOptions.addIfMissing(getApplication(), config as MutableMap<String, Any>)) {
+                withContext(Dispatchers.IO) { ConfigManager.save(code, config) }
+            }
             _configState.value = config
             setupEnvironment()
             withContext(Dispatchers.IO) {
