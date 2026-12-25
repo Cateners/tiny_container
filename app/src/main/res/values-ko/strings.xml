@@ -82,6 +82,11 @@
     <string name="tc4_settings_description">여기서 앱 설정을 구성하세요!\n컨테이너별 설정은 \"기능\" 또는 \"바로가기 - 옵션\"을 참조하세요.</string>
     <string name="tc4_settings_shortcut_title">런처 바로가기 생성기</string>
     <string name="tc4_settings_shortcut_desc">현재 컨테이너의 데스크톱 바로가기를 생성하여 명령을 직접 실행</string>
+    <string name="tc4_settings_terminal_opacity_title">터미널 배경 불투명도</string>
+    <string name="tc4_settings_terminal_opacity_desc">터미널 배경의 불투명도를 조정합니다 (100%는 완전 불투명)</string>
+    <string name="tc4_settings_terminal_blur_title">터미널 배경 흐림 정도</string>
+    <string name="tc4_settings_terminal_blur_desc">반투명한 터미널 배경 뒤의 흐림 강도를 조정합니다</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">컨테이너 자동 실행</string>
     <string name="tc4_settings_auto_launch_desc">다음 컨테이너 실행 시 적용</string>
     <string name="tc4_settings_auto_launch_gui_title">GUI 자동 실행</string>

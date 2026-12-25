@@ -93,6 +93,11 @@
     <string name="tc4_settings_description">এখানে অ্যাপ সেটিংস কনফিগার করুন!\nকন্টেইনার-নির্দিষ্ট সেটিংসের জন্য \"ফিচার\" বা \"শর্টকাট - বিকল্প\" দেখুন।</string>
     <string name="tc4_settings_shortcut_title">লঞ্চার শর্টকাট জেনারেটর</string>
     <string name="tc4_settings_shortcut_desc">বর্তমান কন্টেইনারের জন্য সরাসরি কমান্ড চালানোর জন্য ডেস্কটপ শর্টকাট তৈরি করুন</string>
+    <string name="tc4_settings_terminal_opacity_title">টার্মিনালের পটভূমির অস্বচ্ছতা</string>
+    <string name="tc4_settings_terminal_opacity_desc">টার্মিনালের পটভূমির অস্বচ্ছতা সামঞ্জস্য করুন (100% মানে সম্পূর্ণ অস্বচ্ছ)</string>
+    <string name="tc4_settings_terminal_blur_title">টার্মিনালের পটভূমির ঝাপসা মাত্রা</string>
+    <string name="tc4_settings_terminal_blur_desc">অর্ধ-স্বচ্ছ টার্মিনাল পটভূমির পেছনের ঝাপসা শক্তি সামঞ্জস্য করুন</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">স্বয়ংক্রিয়ভাবে কন্টেইনার চালু</string>
     <string name="tc4_settings_auto_launch_desc">পরবর্তী কন্টেইনার লঞ্চে কার্যকর হবে</string>
     <string name="tc4_settings_auto_launch_gui_title">স্বয়ংক্রিয়ভাবে GUI চালু</string>

@@ -83,6 +83,11 @@
     <string name="tc4_settings_description">Zde nakonfigurujte nastavení aplikace!\nPro nastavení specifická pro kontejner viz \"Funkce\" nebo \"Zkratky - Možnosti\".</string>
     <string name="tc4_settings_shortcut_title">Generátor zástupců spouštěče</string>
     <string name="tc4_settings_shortcut_desc">Vytvořte zástupce na ploše pro aktuální kontejner pro přímé spouštění příkazů</string>
+    <string name="tc4_settings_terminal_opacity_title">Neprůhlednost pozadí terminálu</string>
+    <string name="tc4_settings_terminal_opacity_desc">Upravte neprůhlednost pozadí terminálu (100 % znamená zcela neprůhledné)</string>
+    <string name="tc4_settings_terminal_blur_title">Rozmazání pozadí terminálu</string>
+    <string name="tc4_settings_terminal_blur_desc">Upravte sílu rozmazání za poloprůhledným pozadím terminálu</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Automatické spuštění kontejneru</string>
     <string name="tc4_settings_auto_launch_desc">Projeví se při příštím spuštění kontejneru</string>
     <string name="tc4_settings_auto_launch_gui_title">Automatické spuštění GUI</string>

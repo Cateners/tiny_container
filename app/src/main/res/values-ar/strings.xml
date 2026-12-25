@@ -93,6 +93,11 @@
     <string name="tc4_settings_description">قم بتكوين إعدادات التطبيق هنا!\nللإعدادات الخاصة بالحاوية، انظر \"الميزات\" أو \"الاختصارات - الخيارات\".</string>
     <string name="tc4_settings_shortcut_title">منشئ اختصارات المشغل</string>
     <string name="tc4_settings_shortcut_desc">إنشاء اختصار سطح مكتب للحاوية الحالية لتشغيل الأوامر مباشرة</string>
+    <string name="tc4_settings_terminal_opacity_title">عتامة خلفية الطرفية</string>
+    <string name="tc4_settings_terminal_opacity_desc">اضبط عتامة خلفية الطرفية (100% تعني غير شفافة تماماً)</string>
+    <string name="tc4_settings_terminal_blur_title">درجة تمويه خلفية الطرفية</string>
+    <string name="tc4_settings_terminal_blur_desc">اضبط شدة التمويه خلف خلفية الطرفية شبه الشفافة</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">تشغيل الحاوية تلقائياً</string>
     <string name="tc4_settings_auto_launch_desc">يسري عند تشغيل الحاوية التالي</string>
     <string name="tc4_settings_auto_launch_gui_title">تشغيل الواجهة الرسومية تلقائياً</string>

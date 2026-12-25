@@ -36,6 +36,7 @@ import androidx.annotation.StringRes
 import com.fct.tc4.R
 import com.fct.tc4.databinding.Tc4FragmentSettingsBinding
 import com.fct.tc4.databinding.Tc4SettingsActionItemBinding
+import com.fct.tc4.databinding.Tc4SettingsSliderItemBinding
 import com.fct.tc4.databinding.Tc4SettingsSwitchItemBinding
 import com.fct.tc4.ui.misc.LauncherShortcutDialogFragment
 import com.google.android.material.listitem.ListItemViewHolder
@@ -81,7 +82,9 @@ class SettingsFragment : Fragment() {
 
         adapter = SettingsListAdapter(
             onToggle = { item -> viewModel.toggle(item) },
-            onAction = { item -> handleAction(item) }
+            onAction = { item -> handleAction(item) },
+            onSliderChange = { item, value -> viewModel.setSliderValue(item, value) },
+            getSliderValue = { item -> viewModel.sliderValue(item) }
         )
         binding.recyclerView.adapter = adapter
         binding.recyclerView.layoutManager = LinearLayoutManager(requireContext())
@@ -149,12 +152,15 @@ class SettingsFragment : Fragment() {
 
 private class SettingsListAdapter(
     private val onToggle: (SwitchSetting) -> Unit,
-    private val onAction: (ActionSetting) -> Unit
+    private val onAction: (ActionSetting) -> Unit,
+    private val onSliderChange: (SliderSetting, Int) -> Unit,
+    private val getSliderValue: (SliderSetting) -> Int
 ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
 
     companion object {
         private const val TYPE_SWITCH = 0
         private const val TYPE_ACTION = 1
+        private const val TYPE_SLIDER = 2
     }
 
     private var items: List<SettingsItem> = emptyList()
@@ -176,6 +182,7 @@ private class SettingsListAdapter(
     override fun getItemViewType(position: Int): Int = when (items[position]) {
         is SwitchSetting -> TYPE_SWITCH
         is ActionSetting -> TYPE_ACTION
+        is SliderSetting -> TYPE_SLIDER
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RecyclerView.ViewHolder {
@@ -189,6 +196,10 @@ private class SettingsListAdapter(
                 val b = Tc4SettingsActionItemBinding.inflate(inflater, parent, false)
                 ActionVH(b, onAction)
             }
+            TYPE_SLIDER -> {
+                val b = Tc4SettingsSliderItemBinding.inflate(inflater, parent, false)
+                SliderVH(b, onSliderChange, getSliderValue)
+            }
             else -> error("unknown view type: $viewType")
         }
     }
@@ -199,6 +210,7 @@ private class SettingsListAdapter(
         when (holder) {
             is SwitchVH -> holder.bind(item as SwitchSetting, position, itemCount)
             is ActionVH -> holder.bind(item as ActionSetting, position, itemCount)
+            is SliderVH -> holder.bind(item as SliderSetting, position, itemCount)
         }
     }
 
@@ -241,6 +253,37 @@ private class ActionVH(
         binding.itemDescription.text = ctx.getString(item.descriptionRes)
         binding.itemCard.setOnClickListener {
             onAction(item)
+        }
+    }
+}
+
+private class SliderVH(
+    private val binding: Tc4SettingsSliderItemBinding,
+    private val onSliderChange: (SliderSetting, Int) -> Unit,
+    private val getSliderValue: (SliderSetting) -> Int
+) : ListItemViewHolder(binding.root) {
+
+    fun bind(item: SliderSetting, position: Int, itemCount: Int) {
+        super.bind(position, itemCount)
+        val ctx = itemView.context
+        binding.itemTitle.text = ctx.getString(item.titleRes)
+        binding.itemDescription.text = ctx.getString(item.descriptionRes)
+
+        val current = getSliderValue(item).coerceIn(item.min, item.max)
+        binding.itemSlider.clearOnChangeListeners()
+        binding.itemSlider.valueFrom = item.min.toFloat()
+        binding.itemSlider.valueTo = item.max.toFloat()
+        binding.itemSlider.stepSize = item.step.toFloat()
+        binding.itemSlider.value = current.toFloat()
+        binding.itemValue.text = ctx.getString(R.string.tc4_settings_percent_value, current)
+
+        binding.itemSlider.addOnChangeListener { _, value, fromUser ->
+            if (fromUser) {
+                val newValue = value.toInt()
+                binding.itemValue.text =
+                    ctx.getString(R.string.tc4_settings_percent_value, newValue)
+                onSliderChange(item, newValue)
+            }
         }
     }
 }

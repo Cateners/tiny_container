@@ -86,8 +86,10 @@ class TerminalFragment : Fragment() {
             surfaceInverse to tv.data
         }
 
-        // 背景：75% 不透明
-        val bgColor = (darkBg and 0x00FFFFFF) or 0x80000000.toInt()
+        // 背景不透明度可配置
+        val opacity = Global.terminalBgOpacity
+        val alpha = (opacity * 255 + 50) / 100
+        val bgColor = (darkBg and 0x00FFFFFF) or (alpha shl 24)
         binding.terminalView.setBackgroundColor(bgColor)
 
         // 字体

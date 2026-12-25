@@ -82,6 +82,11 @@
     <string name="tc4_settings_description">यहाँ ऐप सेटिंग्स कॉन्फ़िगर करें!\nकंटेनर-विशिष्ट सेटिंग्स के लिए, \"सुविधाएँ\" या \"शॉर्टकट - विकल्प\" देखें।</string>
     <string name="tc4_settings_shortcut_title">लॉन्चर शॉर्टकट जनरेटर</string>
     <string name="tc4_settings_shortcut_desc">सीधे कमांड चलाने के लिए वर्तमान कंटेनर का डेस्कटॉप शॉर्टकट बनाएँ</string>
+    <string name="tc4_settings_terminal_opacity_title">टर्मिनल की पृष्ठभूमि की अपारदर्शिता</string>
+    <string name="tc4_settings_terminal_opacity_desc">टर्मिनल की पृष्ठभूमि की अपारदर्शिता समायोजित करें (100% पूर्णतः अपारदर्शी)</string>
+    <string name="tc4_settings_terminal_blur_title">टर्मिनल पृष्ठभूमि का धुंधलापन</string>
+    <string name="tc4_settings_terminal_blur_desc">अर्ध-पारदर्शी टर्मिनल पृष्ठभूमि के पीछे धुंधलापन की तीव्रता समायोजित करें</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">कंटेनर स्वतः लॉन्च करें</string>
     <string name="tc4_settings_auto_launch_desc">अगले कंटेनर लॉन्च पर प्रभावी होगा</string>
     <string name="tc4_settings_auto_launch_gui_title">GUI स्वतः लॉन्च करें</string>

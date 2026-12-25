@@ -147,12 +147,19 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private fun applyTerminalBlur(fragment: TerminalFragment) {
+        val radius = Global.terminalBlurRadius
+        val enabled = radius > 0f && Global.terminalBgOpacity < 100
+        fragment.getBlurView()?.setupWith(binding.blurTarget)
+            ?.setBlurRadius(radius)
+            ?.setBlurEnabled(enabled)
+    }
+
     private fun showTerminal() {
         val existing = supportFragmentManager.findFragmentById(R.id.terminal_overlay)
         if (existing != null && existing.view != null) {
             binding.root.post {
-                (existing as? TerminalFragment)?.getBlurView()?.setupWith(binding.blurTarget)
-                    ?.setBlurRadius(2f)
+                (existing as? TerminalFragment)?.let { applyTerminalBlur(it) }
             }
             return
         }
@@ -165,7 +172,7 @@ class MainActivity : AppCompatActivity() {
         binding.root.post {
             val addedFragment = supportFragmentManager.findFragmentByTag("Terminal") as? TerminalFragment
             addedFragment?.let {
-                it.getBlurView()?.setupWith(binding.blurTarget)?.setBlurRadius(2f)
+                applyTerminalBlur(it)
                 binding.wiper.startWipeAnimation(
                     isIn = true,
                     direction = WipeLayout.Direction.TOP_TO_BOTTOM,

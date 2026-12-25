@@ -83,6 +83,11 @@
     <string name="tc4_settings_description">تنظیمات برنامه را اینجا پیکربندی کنید!\nبرای تنظیمات خاص کانتینر، به \"ویژگی‌ها\" یا \"میانبرها - گزینه‌ها\" مراجعه کنید.</string>
     <string name="tc4_settings_shortcut_title">تولیدکننده میانبر راه‌انداز</string>
     <string name="tc4_settings_shortcut_desc">ایجاد میانبر دسکتاپ برای کانتینر فعلی برای اجرای مستقیم فرمان‌ها</string>
+    <string name="tc4_settings_terminal_opacity_title">میزان کدری پس‌زمینه ترمینال</string>
+    <string name="tc4_settings_terminal_opacity_desc">تنظیم میزان کدری پس‌زمینه ترمینال (100% به معنای کاملاً کدر است)</string>
+    <string name="tc4_settings_terminal_blur_title">میزان تارشدگی پس‌زمینه ترمینال</string>
+    <string name="tc4_settings_terminal_blur_desc">تنظیم شدت تارشدگی پشت پس‌زمینه نیمه‌شفاف ترمینال</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">راه‌اندازی خودکار کانتینر</string>
     <string name="tc4_settings_auto_launch_desc">در راه‌اندازی بعدی کانتینر اعمال می‌شود</string>
     <string name="tc4_settings_auto_launch_gui_title">راه‌اندازی خودکار رابط گرافیکی</string>

@@ -72,6 +72,11 @@
     <string name="tc4_settings_description">Sanidi mipangilio ya programu hapa!\nKwa mipangilio mahususi ya kontena, angalia \"Vipengele\" au \"Njia za mkato - Chaguzi\".</string>
     <string name="tc4_settings_shortcut_title">Jenereta ya Njia ya Mkato ya Kizindua</string>
     <string name="tc4_settings_shortcut_desc">Unda njia ya mkato ya eneokazi kwa kontena ya sasa ili kuendesha amri moja kwa moja</string>
+    <string name="tc4_settings_terminal_opacity_title">Opasiti ya Usuli wa Terminali</string>
+    <string name="tc4_settings_terminal_opacity_desc">Rekebisha opasiti ya usuli wa terminali (100% ina maana haina uwazi kabisa)</string>
+    <string name="tc4_settings_terminal_blur_title">Kiwango cha Ukungu cha Usuli wa Terminali</string>
+    <string name="tc4_settings_terminal_blur_desc">Rekebisha nguvu ya ukungu nyuma ya usuli wa terminali wenye uwazi nusu</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Zindua Kontena Kiotomatiki</string>
     <string name="tc4_settings_auto_launch_desc">Inatumika kwenye uzinduzi unaofuata wa kontena</string>
     <string name="tc4_settings_auto_launch_gui_title">Zindua GUI Kiotomatiki</string>

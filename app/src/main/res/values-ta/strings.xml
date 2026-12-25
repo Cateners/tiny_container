@@ -72,6 +72,11 @@
     <string name="tc4_settings_description">செயலி அமைப்புகளை இங்கே உள்ளமைக்கவும்!\nகொள்கலன் சார்ந்த அமைப்புகளுக்கு, \"அம்சங்கள்\" அல்லது \"குறுக்குவழிகள் - விருப்பங்கள்\" ஐப் பார்க்கவும்.</string>
     <string name="tc4_settings_shortcut_title">தொடக்கி குறுக்குவழி உருவாக்கி</string>
     <string name="tc4_settings_shortcut_desc">தற்போதைய கொள்கலனுக்கு நேரடியாக கட்டளைகளை இயக்க டெஸ்க்டாப் குறுக்குவழியை உருவாக்கு</string>
+    <string name="tc4_settings_terminal_opacity_title">முனையத்தின் பின்னணி ஒளிபுகாத் தன்மை</string>
+    <string name="tc4_settings_terminal_opacity_desc">முனையத்தின் பின்னணி ஒளிபுகாத் தன்மையைச் சரிசெய் (100% முழுமையாக ஒளிபுகாது)</string>
+    <string name="tc4_settings_terminal_blur_title">முனையத்தின் பின்னணி மங்கல் அளவு</string>
+    <string name="tc4_settings_terminal_blur_desc">அரை ஒளிபுகும் முனையப் பின்னணிக்குப் பிறகு மங்கலின் தீவிரத்தைச் சரிசெய்</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">கொள்கலனைத் தானாகத் தொடங்கு</string>
     <string name="tc4_settings_auto_launch_desc">அடுத்த கொள்கலன் தொடக்கத்தில் நடைமுறைக்கு வரும்</string>
     <string name="tc4_settings_auto_launch_gui_title">GUI ஐத் தானாகத் தொடங்கு</string>

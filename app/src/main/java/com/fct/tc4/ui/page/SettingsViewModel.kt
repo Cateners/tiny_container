@@ -57,6 +57,16 @@ data class ActionSetting(
     @StringRes override val descriptionRes: Int
 ) : SettingsItem()
 
+/** 滑条型设置项（当前值不保存在列表中，绑定时从 Global 读取） */
+data class SliderSetting(
+    override val id: String,
+    @StringRes override val titleRes: Int,
+    @StringRes override val descriptionRes: Int,
+    val min: Int = 0,
+    val max: Int = 100,
+    val step: Int = 1
+) : SettingsItem()
+
 // ===================== ViewModel =====================
 
 class SettingsViewModel(
@@ -84,6 +94,25 @@ class SettingsViewModel(
             }
         }
         refresh()
+    }
+
+    /** 读取滑条当前值（以 Global 为唯一数据源） */
+    fun sliderValue(item: SliderSetting): Int {
+        val value = when (item.id) {
+            "terminal_bg_opacity" -> Global.terminalBgOpacity
+            "terminal_blur_percent" -> Global.terminalBlurPercent
+            else -> item.min
+        }
+        return value.coerceIn(item.min, item.max)
+    }
+
+    /** 更新滑条设置并持久化（不重建列表，避免拖动时闪烁） */
+    fun setSliderValue(item: SliderSetting, value: Int) {
+        val clamped = value.coerceIn(item.min, item.max)
+        when (item.id) {
+            "terminal_bg_opacity" -> Global.terminalBgOpacity = clamped
+            "terminal_blur_percent" -> Global.terminalBlurPercent = clamped
+        }
     }
 
     fun refresh() {
@@ -151,6 +180,20 @@ class SettingsViewModel(
                 id = "battery_unlimited",
                 titleRes = R.string.tc4_settings_battery_title,
                 descriptionRes = R.string.tc4_settings_battery_desc
+            )
+        )
+        items.add(
+            SliderSetting(
+                id = "terminal_bg_opacity",
+                titleRes = R.string.tc4_settings_terminal_opacity_title,
+                descriptionRes = R.string.tc4_settings_terminal_opacity_desc
+            )
+        )
+        items.add(
+            SliderSetting(
+                id = "terminal_blur_percent",
+                titleRes = R.string.tc4_settings_terminal_blur_title,
+                descriptionRes = R.string.tc4_settings_terminal_blur_desc
             )
         )
         _items.value = items

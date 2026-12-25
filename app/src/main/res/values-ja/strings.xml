@@ -82,6 +82,11 @@
     <string name="tc4_settings_description">ここでアプリ設定を行います！\nコンテナ固有の設定については、「機能」または「ショートカット - オプション」を参照してください。</string>
     <string name="tc4_settings_shortcut_title">ランチャーショートカットジェネレーター</string>
     <string name="tc4_settings_shortcut_desc">現在のコンテナのデスクトップショートカットを作成し、コマンドを直接実行</string>
+    <string name="tc4_settings_terminal_opacity_title">端末の背景の不透明度</string>
+    <string name="tc4_settings_terminal_opacity_desc">端末の背景の不透明度を調整します（100%で完全に不透明）</string>
+    <string name="tc4_settings_terminal_blur_title">端末の背景のぼかし強度</string>
+    <string name="tc4_settings_terminal_blur_desc">半透明の端末背景の後ろのぼかし強度を調整します</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">コンテナを自動起動</string>
     <string name="tc4_settings_auto_launch_desc">次回のコンテナ起動時に有効</string>
     <string name="tc4_settings_auto_launch_gui_title">GUIを自動起動</string>

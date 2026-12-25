@@ -72,6 +72,11 @@
     <string name="tc4_settings_description">Configure as definições do aplicativo aqui!\nPara definições específicas do contêiner, veja \"Recursos\" ou \"Atalhos - Opções\".</string>
     <string name="tc4_settings_shortcut_title">Gerador de Atalhos do Launcher</string>
     <string name="tc4_settings_shortcut_desc">Crie um atalho na área de trabalho para o contêiner atual para executar comandos diretamente</string>
+    <string name="tc4_settings_terminal_opacity_title">Opacidade do Fundo do Terminal</string>
+    <string name="tc4_settings_terminal_opacity_desc">Ajuste a opacidade do fundo do terminal (100% é totalmente opaco)</string>
+    <string name="tc4_settings_terminal_blur_title">Desfoque do Fundo do Terminal</string>
+    <string name="tc4_settings_terminal_blur_desc">Ajuste a intensidade do desfoque atrás do fundo semitransparente do terminal</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Iniciar Contêiner Automaticamente</string>
     <string name="tc4_settings_auto_launch_desc">Entra em vigor na próxima inicialização do contêiner</string>
     <string name="tc4_settings_auto_launch_gui_title">Iniciar GUI Automaticamente</string>

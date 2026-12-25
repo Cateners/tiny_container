@@ -72,6 +72,11 @@
     <string name="tc4_settings_description">Konfigurera appinställningar här!\nFör containerspecifika inställningar, se \"Funktioner\" eller \"Genvägar - Alternativ\".</string>
     <string name="tc4_settings_shortcut_title">Startprogram-genvägsgenerator</string>
     <string name="tc4_settings_shortcut_desc">Skapa en skrivbordsgenväg för den aktuella containern för att köra kommandon direkt</string>
+    <string name="tc4_settings_terminal_opacity_title">Opacitet för terminalbakgrunden</string>
+    <string name="tc4_settings_terminal_opacity_desc">Justera opaciteten för terminalbakgrunden (100 % är helt ogenomtränglig)</string>
+    <string name="tc4_settings_terminal_blur_title">Oskärpa för terminalbakgrunden</string>
+    <string name="tc4_settings_terminal_blur_desc">Justera styrkan på oskärpan bakom den halvgenomträngliga terminalbakgrunden</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Starta container automatiskt</string>
     <string name="tc4_settings_auto_launch_desc">Träder i kraft vid nästa containerstart</string>
     <string name="tc4_settings_auto_launch_gui_title">Starta GUI automatiskt</string>

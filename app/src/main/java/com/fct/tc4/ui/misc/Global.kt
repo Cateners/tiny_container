@@ -48,6 +48,19 @@ object Global {
         get() = sharedPrefs.getInt("terminal_font_size", 42)
         set(value) = sharedPrefs.edit { putInt("terminal_font_size", value) }
 
+    var terminalBgOpacity: Int
+        get() = sharedPrefs.getInt("terminal_bg_opacity", 80).coerceIn(0, 100)
+        set(value) = sharedPrefs.edit { putInt("terminal_bg_opacity", value.coerceIn(0, 100)) }
+
+    var terminalBlurPercent: Int
+        get() = sharedPrefs.getInt("terminal_blur_percent", 20).coerceIn(0, 100)
+        set(value) = sharedPrefs.edit { putInt("terminal_blur_percent", value.coerceIn(0, 100)) }
+
+    const val MAX_TERMINAL_BLUR_RADIUS = 10f
+
+    val terminalBlurRadius: Float
+        get() = terminalBlurPercent / 100f * MAX_TERMINAL_BLUR_RADIUS
+
     var shouldResetBootstrap: Boolean
         get() = sharedPrefs.getBoolean("reset_bootstrap", true)
         set(value) = sharedPrefs.edit { putBoolean("reset_bootstrap", value) }

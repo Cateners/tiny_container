@@ -72,6 +72,11 @@
     <string name="tc4_settings_description">Configureer hier de app-instellingen!\nVoor containerspecifieke instellingen, zie \"Functies\" of \"Snelkoppelingen - Opties\".</string>
     <string name="tc4_settings_shortcut_title">Launcher-snelkoppelingsgenerator</string>
     <string name="tc4_settings_shortcut_desc">Maak een bureaubladsnelkoppeling voor de huidige container om opdrachten direct uit te voeren</string>
+    <string name="tc4_settings_terminal_opacity_title">Dekking van de terminalachtergrond</string>
+    <string name="tc4_settings_terminal_opacity_desc">Pas de dekking van de terminalachtergrond aan (100% is volledig ondoorzichtig)</string>
+    <string name="tc4_settings_terminal_blur_title">Vervaging van de terminalachtergrond</string>
+    <string name="tc4_settings_terminal_blur_desc">Pas de sterkte van de vervaging aan achter de doorschijnende terminalachtergrond</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Container automatisch starten</string>
     <string name="tc4_settings_auto_launch_desc">Wordt van kracht bij volgende containerstart</string>
     <string name="tc4_settings_auto_launch_gui_title">GUI automatisch starten</string>

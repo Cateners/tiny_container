@@ -82,6 +82,11 @@
     <string name="tc4_settings_description">Configura aquí os axustes da aplicación!\nPara axustes específicos do contedor, consulta \"Funcións\" ou \"Atallos - Opcións\".</string>
     <string name="tc4_settings_shortcut_title">Xerador de atallos do lanzador</string>
     <string name="tc4_settings_shortcut_desc">Crea un atallo no escritorio para o contedor actual e executa comandos directamente</string>
+    <string name="tc4_settings_terminal_opacity_title">Opacidade do fondo do terminal</string>
+    <string name="tc4_settings_terminal_opacity_desc">Axusta a opacidade do fondo do terminal (100 % é completamente opaco)</string>
+    <string name="tc4_settings_terminal_blur_title">Desenfoque do fondo do terminal</string>
+    <string name="tc4_settings_terminal_blur_desc">Axusta a intensidade do desenfoque tras o fondo semitransparente do terminal</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Iniciar contedor automaticamente</string>
     <string name="tc4_settings_auto_launch_desc">Terá efecto no seguinte lanzamento do contedor</string>
     <string name="tc4_settings_auto_launch_gui_title">Iniciar GUI automaticamente</string>

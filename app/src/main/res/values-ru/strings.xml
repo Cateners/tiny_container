@@ -72,6 +72,11 @@
     <string name="tc4_settings_description">Настройте параметры приложения здесь!\nДля настроек конкретного контейнера см. \"Функции\" или \"Ярлыки - Параметры\".</string>
     <string name="tc4_settings_shortcut_title">Генератор ярлыков запуска</string>
     <string name="tc4_settings_shortcut_desc">Создайте ярлык на рабочем столе для текущего контейнера для прямого выполнения команд</string>
+    <string name="tc4_settings_terminal_opacity_title">Непрозрачность фона терминала</string>
+    <string name="tc4_settings_terminal_opacity_desc">Настройте непрозрачность фона терминала (100% — полностью непрозрачный)</string>
+    <string name="tc4_settings_terminal_blur_title">Размытие фона терминала</string>
+    <string name="tc4_settings_terminal_blur_desc">Настройте силу размытия за полупрозрачным фоном терминала</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Автозапуск контейнера</string>
     <string name="tc4_settings_auto_launch_desc">Вступит в силу при следующем запуске контейнера</string>
     <string name="tc4_settings_auto_launch_gui_title">Автозапуск GUI</string>

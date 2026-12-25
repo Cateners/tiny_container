@@ -82,6 +82,11 @@
     <string name="tc4_settings_description">Configura qui le impostazioni dell\'app!\nPer impostazioni specifiche del contenitore, vedi \"Funzionalità\" o \"Scorciatoie - Opzioni\".</string>
     <string name="tc4_settings_shortcut_title">Generatore di scorciatoie del launcher</string>
     <string name="tc4_settings_shortcut_desc">Crea una scorciatoia sul desktop per il contenitore corrente per eseguire comandi direttamente</string>
+    <string name="tc4_settings_terminal_opacity_title">Opacità dello sfondo del terminale</string>
+    <string name="tc4_settings_terminal_opacity_desc">Regola l\'opacità dello sfondo del terminale (100% è completamente opaco)</string>
+    <string name="tc4_settings_terminal_blur_title">Sfocatura dello sfondo del terminale</string>
+    <string name="tc4_settings_terminal_blur_desc">Regola l\'intensità della sfocatura dietro lo sfondo semitrasparente del terminale</string>
+    <string name="tc4_settings_percent_value">%1$d%%</string>
     <string name="tc4_settings_auto_launch_title">Avvio automatico del contenitore</string>
     <string name="tc4_settings_auto_launch_desc">Avrà effetto al prossimo avvio del contenitore</string>
     <string name="tc4_settings_auto_launch_gui_title">Avvio automatico della GUI</string>
