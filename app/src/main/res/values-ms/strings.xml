@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Benarkan kontena mengakses fail Android\nApabila menggunakan kontena rasmi, storan Android biasanya di /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Bateri Tanpa Had</string>
     <string name="tc4_settings_battery_desc">Nyahdayakan pengoptimuman bateri untuk mengelakkan aplikasi dimatikan oleh sistem</string>
+    <string name="tc4_settings_keep_awake_title">Kekal Berjaga</string>
+    <string name="tc4_settings_keep_awake_desc">Pegang kunci bangun (wake lock) semasa kontena berjalan untuk mengelakkan CPU daripada tidur</string>
+    <string name="tc4_settings_notification_permission_title">Kebenaran Pemberitahuan</string>
+    <string name="tc4_settings_notification_permission_desc">Benarkan pemberitahuan berterusan dipaparkan semasa kontena berjalan untuk mengekalkannya aktif</string>
     <string name="tc4_help_source_code_title">Repositori Kod Sumber</string>
     <string name="tc4_help_source_code_desc">Lihat setiap baris kod. Dapatkan dokumen, beri maklum balas dan banyak lagi.</string>
     <string name="tc4_help_releases_title">Halaman Keluaran</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Minta Akses Fail</string>
     <string name="tc4_menu_battery_optimization">Nyahdayakan Pengoptimuman Bateri</string>
     <string name="tc4_menu_shortcuts">Pintasan</string>
+    <string name="tc4_menu_notification_permission">Minta Kebenaran Pemberitahuan</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Status kontena</string>
+    <string name="tc4_notification_channel_desc">Memaparkan pemberitahuan semasa kontena berjalan</string>
+    <string name="tc4_notification_starting_title">Memulakan kontena: %1$s</string>
+    <string name="tc4_notification_running_title">Kontena berjalan: %1$s</string>
+    <string name="tc4_notification_running_text">Ketik untuk kembali ke kontena</string>
+    <string name="tc4_notification_stop_action">Hentikan</string>
+    <string name="tc4_notification_signal9_title">Kontena telah ditamatkan oleh sistem</string>
+    <string name="tc4_notification_signal9_text">Ketik untuk melihat penyelesaian</string>
 
 
 </resources>

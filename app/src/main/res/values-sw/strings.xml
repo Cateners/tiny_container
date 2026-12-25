@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Ruhusu kontena kufikia faili za Android\nUnapotumia kontena rasmi, hifadhi ya Android kwa kawaida iko /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Betri Bila Kizuizi</string>
     <string name="tc4_settings_battery_desc">Zima uboreshaji wa betri ili kuzuia programu isiuawe na mfumo</string>
+    <string name="tc4_settings_keep_awake_title">Kaa Macho</string>
+    <string name="tc4_settings_keep_awake_desc">Shikilia kufuli ya kuamsha (wake lock) kontena inapofanya kazi ili kuzuia CPU kulala</string>
+    <string name="tc4_settings_notification_permission_title">Ruhusa ya Arifa</string>
+    <string name="tc4_settings_notification_permission_desc">Ruhusu arifa ya kudumu kuonyeshwa kontena inapofanya kazi ili kuiweka hai</string>
     <string name="tc4_help_source_code_title">Hifadhi ya Msimbo wa Chanzo</string>
     <string name="tc4_help_source_code_desc">Tazama kila mstari wa msimbo. Pata nyaraka, toa maoni na zaidi.</string>
     <string name="tc4_help_releases_title">Ukurasa wa Matoleo</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Omba Ufikiaji wa Faili</string>
     <string name="tc4_menu_battery_optimization">Zima Uboreshaji wa Betri</string>
     <string name="tc4_menu_shortcuts">Njia za Mkato</string>
+    <string name="tc4_menu_notification_permission">Omba Ruhusa ya Arifa</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Hali ya kontena</string>
+    <string name="tc4_notification_channel_desc">Inaonyesha arifa kontena inapofanya kazi</string>
+    <string name="tc4_notification_starting_title">Inaanzisha kontena: %1$s</string>
+    <string name="tc4_notification_running_title">Kontena inafanya kazi: %1$s</string>
+    <string name="tc4_notification_running_text">Gusa kurudi kwenye kontena</string>
+    <string name="tc4_notification_stop_action">Simamisha</string>
+    <string name="tc4_notification_signal9_title">Kontena ilisitishwa na mfumo</string>
+    <string name="tc4_notification_signal9_text">Gusa kuona suluhisho</string>
 
 
 </resources>

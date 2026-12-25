@@ -96,6 +96,10 @@
     <string name="tc4_settings_manage_files_desc">Permettre au conteneur d\'accéder aux fichiers Android\nAvec les conteneurs officiels, le stockage Android se trouve généralement sous /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Batterie sans restriction</string>
     <string name="tc4_settings_battery_desc">Désactiver l\'optimisation de la batterie pour empêcher l\'application d\'être tuée par le système</string>
+    <string name="tc4_settings_keep_awake_title">Garder l\'appareil éveillé</string>
+    <string name="tc4_settings_keep_awake_desc">Maintient un verrou d\'éveil (wake lock) pendant l\'exécution du conteneur pour empêcher la mise en veille du CPU</string>
+    <string name="tc4_settings_notification_permission_title">Permission des notifications</string>
+    <string name="tc4_settings_notification_permission_desc">Autoriser l\'affichage d\'une notification persistante pendant l\'exécution du conteneur pour le maintenir actif</string>
 
     <string name="tc4_help_source_code_title">Dépôt de code source</string>
     <string name="tc4_help_source_code_desc">Voyez chaque ligne de code. Obtenez de la documentation, donnez votre avis et plus encore.</string>
@@ -262,6 +266,17 @@
     <string name="tc4_menu_file_permission">Demander l\'accès aux fichiers</string>
     <string name="tc4_menu_battery_optimization">Désactiver l\'optimisation de la batterie</string>
     <string name="tc4_menu_shortcuts">Raccourcis</string>
+    <string name="tc4_menu_notification_permission">Demander la permission des notifications</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">État du conteneur</string>
+    <string name="tc4_notification_channel_desc">Affiche une notification pendant qu\'un conteneur est en cours d\'exécution</string>
+    <string name="tc4_notification_starting_title">Démarrage du conteneur : %1$s</string>
+    <string name="tc4_notification_running_title">Conteneur en cours d\'exécution : %1$s</string>
+    <string name="tc4_notification_running_text">Appuyez pour revenir au conteneur</string>
+    <string name="tc4_notification_stop_action">Arrêter</string>
+    <string name="tc4_notification_signal9_title">Le conteneur a été terminé par le système</string>
+    <string name="tc4_notification_signal9_text">Appuyez pour voir la solution</string>
 
 
 </resources>

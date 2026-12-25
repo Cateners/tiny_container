@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Zezwól kontenerowi na dostęp do plików Androida\nPrzy użyciu oficjalnych kontenerów pamięć Androida znajduje się zwykle w /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Bateria bez ograniczeń</string>
     <string name="tc4_settings_battery_desc">Wyłącz optymalizację baterii, aby zapobiec zabiciu aplikacji przez system</string>
+    <string name="tc4_settings_keep_awake_title">Nie usypiaj</string>
+    <string name="tc4_settings_keep_awake_desc">Utrzymuje blokadę wybudzania (wake lock) podczas działania kontenera, aby zapobiec uśpieniu CPU</string>
+    <string name="tc4_settings_notification_permission_title">Uprawnienie do powiadomień</string>
+    <string name="tc4_settings_notification_permission_desc">Zezwól na wyświetlanie stałego powiadomienia podczas działania kontenera, aby pozostał aktywny</string>
     <string name="tc4_help_source_code_title">Repozytorium kodu źródłowego</string>
     <string name="tc4_help_source_code_desc">Zobacz każdą linię kodu. Uzyskaj dokumentację, przekaż opinię i więcej.</string>
     <string name="tc4_help_releases_title">Strona wydań</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Poproś o dostęp do plików</string>
     <string name="tc4_menu_battery_optimization">Wyłącz optymalizację baterii</string>
     <string name="tc4_menu_shortcuts">Skróty</string>
+    <string name="tc4_menu_notification_permission">Poproś o uprawnienie do powiadomień</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Stan kontenera</string>
+    <string name="tc4_notification_channel_desc">Wyświetla powiadomienie podczas działania kontenera</string>
+    <string name="tc4_notification_starting_title">Uruchamianie kontenera: %1$s</string>
+    <string name="tc4_notification_running_title">Kontener działa: %1$s</string>
+    <string name="tc4_notification_running_text">Dotknij, aby wrócić do kontenera</string>
+    <string name="tc4_notification_stop_action">Zatrzymaj</string>
+    <string name="tc4_notification_signal9_title">Kontener został zakończony przez system</string>
+    <string name="tc4_notification_signal9_text">Dotknij, aby zobaczyć rozwiązanie</string>
 
 
 </resources>

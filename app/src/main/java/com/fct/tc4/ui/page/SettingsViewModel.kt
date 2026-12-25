@@ -18,10 +18,12 @@
 package com.fct.tc4.ui.page
 
 import android.app.Application
+import android.os.Build
 import androidx.annotation.StringRes
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
+import com.fct.tc4.ContainerManager
 import com.fct.tc4.R
 import com.fct.tc4.ui.misc.Global
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -76,12 +78,16 @@ class SettingsViewModel(
             "reset_bootstrap" -> Global.shouldResetBootstrap = newChecked
             "use_legacy_proot" -> Global.useLegacyProot = newChecked
             "auto_check_update" -> Global.autoCheckUpdate = newChecked
+            "keep_awake" -> {
+                Global.keepAwake = newChecked
+                ContainerManager.onKeepAwakeSettingChanged()
+            }
         }
         refresh()
     }
 
-    private fun refresh() {
-        _items.value = listOf(
+    fun refresh() {
+        val items = mutableListOf<SettingsItem>(
             ActionSetting(
                 id = "launcher_shortcut",
                 titleRes = R.string.tc4_settings_shortcut_title,
@@ -106,6 +112,12 @@ class SettingsViewModel(
                 isChecked = Global.useLegacyProot
             ),
             SwitchSetting(
+                id = "keep_awake",
+                titleRes = R.string.tc4_settings_keep_awake_title,
+                descriptionRes = R.string.tc4_settings_keep_awake_desc,
+                isChecked = Global.keepAwake
+            ),
+            SwitchSetting(
                 id = "reset_bootstrap",
                 titleRes = R.string.tc4_settings_reset_bootstrap_title,
                 descriptionRes = R.string.tc4_settings_reset_bootstrap_desc,
@@ -116,18 +128,32 @@ class SettingsViewModel(
                 titleRes = R.string.tc4_settings_auto_check_update_title,
                 descriptionRes = R.string.tc4_settings_auto_check_update_desc,
                 isChecked = Global.autoCheckUpdate
-            ),
+            )
+        )
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            items.add(
+                ActionSetting(
+                    id = "notification_permission",
+                    titleRes = R.string.tc4_settings_notification_permission_title,
+                    descriptionRes = R.string.tc4_settings_notification_permission_desc
+                )
+            )
+        }
+        items.add(
             ActionSetting(
                 id = "manage_files",
                 titleRes = R.string.tc4_settings_manage_files_title,
                 descriptionRes = R.string.tc4_settings_manage_files_desc
-            ),
+            )
+        )
+        items.add(
             ActionSetting(
                 id = "battery_unlimited",
                 titleRes = R.string.tc4_settings_battery_title,
                 descriptionRes = R.string.tc4_settings_battery_desc
             )
         )
+        _items.value = items
     }
 
     class Factory(

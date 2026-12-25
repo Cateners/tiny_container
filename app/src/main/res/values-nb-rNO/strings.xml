@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Tillat containeren å få tilgang til Android-filer\nVed bruk av offisielle containere er Android-lagring vanligvis på /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Batteri ubegrenset</string>
     <string name="tc4_settings_battery_desc">Deaktiver batterioptimalisering for å forhindre at appen blir drept av systemet</string>
+    <string name="tc4_settings_keep_awake_title">Hold våken</string>
+    <string name="tc4_settings_keep_awake_desc">Holder en våkelås (wake lock) mens containeren kjører for å forhindre at CPU-en sover</string>
+    <string name="tc4_settings_notification_permission_title">Varseltillatelse</string>
+    <string name="tc4_settings_notification_permission_desc">Tillat at et vedvarende varsel vises mens containeren kjører for å holde den i live</string>
     <string name="tc4_help_source_code_title">Kildekodearkiv</string>
     <string name="tc4_help_source_code_desc">Se hver linje med kode. Få dokumentasjon, gi tilbakemelding og mer.</string>
     <string name="tc4_help_releases_title">Utgivelsesside</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Be om filtilgang</string>
     <string name="tc4_menu_battery_optimization">Deaktiver batterioptimalisering</string>
     <string name="tc4_menu_shortcuts">Snarveier</string>
+    <string name="tc4_menu_notification_permission">Be om varseltillatelse</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Containerstatus</string>
+    <string name="tc4_notification_channel_desc">Viser et varsel mens en container kjører</string>
+    <string name="tc4_notification_starting_title">Starter container: %1$s</string>
+    <string name="tc4_notification_running_title">Container kjører: %1$s</string>
+    <string name="tc4_notification_running_text">Trykk for å gå tilbake til containeren</string>
+    <string name="tc4_notification_stop_action">Stopp</string>
+    <string name="tc4_notification_signal9_title">Containeren ble avsluttet av systemet</string>
+    <string name="tc4_notification_signal9_text">Trykk for å se løsningen</string>
 
 
 </resources>

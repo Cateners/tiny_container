@@ -95,6 +95,10 @@
     <string name="tc4_settings_manage_files_desc">कंटेनर को Android फ़ाइलों तक पहुँचने की अनुमति दें\nआधिकारिक कंटेनरों का उपयोग करते समय, Android संग्रहण आमतौर पर /mnt/sdcard पर होता है</string>
     <string name="tc4_settings_battery_title">बैटरी असीमित</string>
     <string name="tc4_settings_battery_desc">ऐप को सिस्टम द्वारा मारे जाने से रोकने के लिए बैटरी ऑप्टिमाइज़ेशन अक्षम करें</string>
+    <string name="tc4_settings_keep_awake_title">जागृत रखें</string>
+    <string name="tc4_settings_keep_awake_desc">CPU को स्लीप होने से रोकने के लिए कंटेनर चलने के दौरान वेक लॉक रखें</string>
+    <string name="tc4_settings_notification_permission_title">सूचना अनुमति</string>
+    <string name="tc4_settings_notification_permission_desc">कंटेनर को सक्रिय रखने के लिए कंटेनर चलने के दौरान एक स्थायी सूचना दिखाने की अनुमति दें</string>
 
     <string name="tc4_help_source_code_title">स्रोत कोड रिपॉज़िटरी</string>
     <string name="tc4_help_source_code_desc">कोड की हर पंक्ति देखें। दस्तावेज़ प्राप्त करें, प्रतिक्रिया दें और अधिक।</string>
@@ -261,6 +265,17 @@
     <string name="tc4_menu_file_permission">फ़ाइल एक्सेस का अनुरोध करें</string>
     <string name="tc4_menu_battery_optimization">बैटरी ऑप्टिमाइज़ेशन अक्षम करें</string>
     <string name="tc4_menu_shortcuts">शॉर्टकट</string>
+    <string name="tc4_menu_notification_permission">सूचना अनुमति का अनुरोध करें</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">कंटेनर स्थिति</string>
+    <string name="tc4_notification_channel_desc">कंटेनर चलने के दौरान एक सूचना दिखाता है</string>
+    <string name="tc4_notification_starting_title">कंटेनर शुरू हो रहा है: %1$s</string>
+    <string name="tc4_notification_running_title">कंटेनर चल रहा है: %1$s</string>
+    <string name="tc4_notification_running_text">कंटेनर पर लौटने के लिए टैप करें</string>
+    <string name="tc4_notification_stop_action">रोकें</string>
+    <string name="tc4_notification_signal9_title">कंटेनर को सिस्टम द्वारा समाप्त कर दिया गया</string>
+    <string name="tc4_notification_signal9_text">समाधान देखने के लिए टैप करें</string>
 
 
 </resources>

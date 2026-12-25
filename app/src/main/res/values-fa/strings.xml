@@ -96,6 +96,10 @@
     <string name="tc4_settings_manage_files_desc">اجازه دسترسی کانتینر به فایل‌های اندروید\nهنگام استفاده از کانتینرهای رسمی، حافظه اندروید معمولاً در /mnt/sdcard است</string>
     <string name="tc4_settings_battery_title">باتری نامحدود</string>
     <string name="tc4_settings_battery_desc">غیرفعال کردن بهینه‌سازی باتری برای جلوگیری از کشته شدن برنامه توسط سیستم</string>
+    <string name="tc4_settings_keep_awake_title">بیدار نگه داشتن</string>
+    <string name="tc4_settings_keep_awake_desc">در طول اجرای کانتینر قفل بیدارباش (wake lock) را نگه می‌دارد تا از به خواب رفتن CPU جلوگیری کند</string>
+    <string name="tc4_settings_notification_permission_title">مجوز اعلان</string>
+    <string name="tc4_settings_notification_permission_desc">اجازه دادن به نمایش یک اعلان دائمی در طول اجرای کانتینر برای زنده نگه داشتن آن</string>
 
     <string name="tc4_help_source_code_title">مخزن کد منبع</string>
     <string name="tc4_help_source_code_desc">هر خط کد را ببینید. مستندات دریافت کنید، بازخورد دهید و بیشتر.</string>
@@ -262,6 +266,17 @@
     <string name="tc4_menu_file_permission">درخواست دسترسی به فایل</string>
     <string name="tc4_menu_battery_optimization">غیرفعال کردن بهینه‌سازی باتری</string>
     <string name="tc4_menu_shortcuts">میانبرها</string>
+    <string name="tc4_menu_notification_permission">درخواست مجوز اعلان</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">وضعیت کانتینر</string>
+    <string name="tc4_notification_channel_desc">در طول اجرای کانتینر یک اعلان نمایش می‌دهد</string>
+    <string name="tc4_notification_starting_title">در حال شروع کانتینر: %1$s</string>
+    <string name="tc4_notification_running_title">کانتینر در حال اجرا: %1$s</string>
+    <string name="tc4_notification_running_text">برای بازگشت به کانتینر ضربه بزنید</string>
+    <string name="tc4_notification_stop_action">توقف</string>
+    <string name="tc4_notification_signal9_title">کانتینر توسط سیستم خاتمه یافت</string>
+    <string name="tc4_notification_signal9_text">برای مشاهده راه‌حل ضربه بزنید</string>
 
 
 </resources>

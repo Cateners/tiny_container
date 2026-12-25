@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Разрешить контейнеру доступ к файлам Android\nПри использовании официальных контейнеров хранилище Android обычно находится в /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Батарея без ограничений</string>
     <string name="tc4_settings_battery_desc">Отключить оптимизацию батареи, чтобы предотвратить завершение приложения системой</string>
+    <string name="tc4_settings_keep_awake_title">Не давать засыпать</string>
+    <string name="tc4_settings_keep_awake_desc">Удерживает блокировку пробуждения (wake lock), пока контейнер запущен, чтобы ЦП не уходил в спящий режим</string>
+    <string name="tc4_settings_notification_permission_title">Разрешение на уведомления</string>
+    <string name="tc4_settings_notification_permission_desc">Разрешить показ постоянного уведомления во время работы контейнера, чтобы поддерживать его активность</string>
     <string name="tc4_help_source_code_title">Репозиторий исходного кода</string>
     <string name="tc4_help_source_code_desc">Смотрите каждую строку кода. Получайте документацию, оставляйте отзывы и многое другое.</string>
     <string name="tc4_help_releases_title">Страница релизов</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Запросить доступ к файлам</string>
     <string name="tc4_menu_battery_optimization">Отключить оптимизацию батареи</string>
     <string name="tc4_menu_shortcuts">Ярлыки</string>
+    <string name="tc4_menu_notification_permission">Запросить разрешение на уведомления</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Состояние контейнера</string>
+    <string name="tc4_notification_channel_desc">Показывает уведомление, пока контейнер запущен</string>
+    <string name="tc4_notification_starting_title">Запуск контейнера: %1$s</string>
+    <string name="tc4_notification_running_title">Контейнер запущен: %1$s</string>
+    <string name="tc4_notification_running_text">Нажмите, чтобы вернуться к контейнеру</string>
+    <string name="tc4_notification_stop_action">Остановить</string>
+    <string name="tc4_notification_signal9_title">Контейнер был завершён системой</string>
+    <string name="tc4_notification_signal9_text">Нажмите, чтобы посмотреть решение</string>
 
 
 </resources>

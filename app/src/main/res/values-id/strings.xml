@@ -95,6 +95,10 @@
     <string name="tc4_settings_manage_files_desc">Izinkan kontainer mengakses file Android\nSaat menggunakan kontainer resmi, penyimpanan Android biasanya di /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Baterai Tanpa Batasan</string>
     <string name="tc4_settings_battery_desc">Nonaktifkan optimasi baterai untuk mencegah aplikasi dimatikan oleh sistem</string>
+    <string name="tc4_settings_keep_awake_title">Tetap Terjaga</string>
+    <string name="tc4_settings_keep_awake_desc">Tahan wake lock saat kontainer berjalan untuk mencegah CPU tidur</string>
+    <string name="tc4_settings_notification_permission_title">Izin Notifikasi</string>
+    <string name="tc4_settings_notification_permission_desc">Izinkan notifikasi persisten ditampilkan saat kontainer berjalan agar tetap aktif</string>
 
     <string name="tc4_help_source_code_title">Repositori Kode Sumber</string>
     <string name="tc4_help_source_code_desc">Lihat setiap baris kode. Dapatkan dokumen, berikan umpan balik, dan lainnya.</string>
@@ -261,6 +265,17 @@
     <string name="tc4_menu_file_permission">Minta Akses File</string>
     <string name="tc4_menu_battery_optimization">Nonaktifkan Optimasi Baterai</string>
     <string name="tc4_menu_shortcuts">Pintasan</string>
+    <string name="tc4_menu_notification_permission">Minta Izin Notifikasi</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Status kontainer</string>
+    <string name="tc4_notification_channel_desc">Menampilkan notifikasi saat kontainer berjalan</string>
+    <string name="tc4_notification_starting_title">Memulai kontainer: %1$s</string>
+    <string name="tc4_notification_running_title">Kontainer berjalan: %1$s</string>
+    <string name="tc4_notification_running_text">Ketuk untuk kembali ke kontainer</string>
+    <string name="tc4_notification_stop_action">Hentikan</string>
+    <string name="tc4_notification_signal9_title">Kontainer dihentikan oleh sistem</string>
+    <string name="tc4_notification_signal9_text">Ketuk untuk melihat solusi</string>
 
 
 </resources>

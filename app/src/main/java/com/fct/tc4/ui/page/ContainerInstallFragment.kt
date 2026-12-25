@@ -92,6 +92,16 @@ class ContainerInstallFragment : Fragment() {
         )
     }
 
+    /** 由 Activity 菜单栏调用，跳转应用通知设置 */
+    fun onNotificationAction() {
+        if (!isAdded) return
+        startActivity(
+            Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).apply {
+                putExtra(Settings.EXTRA_APP_PACKAGE, requireContext().packageName)
+            }
+        )
+    }
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,

@@ -21,10 +21,13 @@ import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.viewModelScope
+import com.fct.tc4.ContainerManager
 import com.fct.tc4.ui.misc.ConfigManager
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
 
 // ===================== Data Models =====================
 
@@ -125,11 +128,23 @@ class FeaturesViewModel(application: Application) : AndroidViewModel(application
     /** 由 Fragment 注入的保存回调 */
     private var saveAction: (() -> Unit)? = null
 
-    /** 麦克风启用状态（仅内存，不持久化） */
+    /** 麦克风启用状态（仅内存，不持久化，由 ContainerManager 统一持有） */
     private var micEnabled = false
 
     private val _featureItems = MutableStateFlow<List<FeatureItem>>(emptyList())
     val featureItems: StateFlow<List<FeatureItem>> = _featureItems.asStateFlow()
+
+    init {
+        micEnabled = ContainerManager.micEnabled.value
+        viewModelScope.launch {
+            ContainerManager.micEnabled.collect { enabled ->
+                if (micEnabled != enabled) {
+                    micEnabled = enabled
+                    refresh()
+                }
+            }
+        }
+    }
 
     /**
      * 绑定父容器的 config 引用。设防重复绑定（旋转重建时 ViewModel 存活，忽略后续注入）。

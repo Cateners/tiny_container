@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Cho phép container truy cập tệp Android\nKhi sử dụng container chính thức, bộ nhớ Android thường nằm tại /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Pin Không Giới hạn</string>
     <string name="tc4_settings_battery_desc">Tắt tối ưu hóa pin để ngăn ứng dụng bị hệ thống tắt</string>
+    <string name="tc4_settings_keep_awake_title">Giữ máy thức</string>
+    <string name="tc4_settings_keep_awake_desc">Giữ khóa đánh thức (wake lock) khi container đang chạy để ngăn CPU ngủ</string>
+    <string name="tc4_settings_notification_permission_title">Quyền Thông báo</string>
+    <string name="tc4_settings_notification_permission_desc">Cho phép hiển thị thông báo thường trực khi container đang chạy để giữ nó luôn hoạt động</string>
     <string name="tc4_help_source_code_title">Kho Lưu trữ Mã Nguồn</string>
     <string name="tc4_help_source_code_desc">Xem từng dòng mã. Nhận tài liệu, gửi phản hồi và hơn thế nữa.</string>
     <string name="tc4_help_releases_title">Trang Phát hành</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Yêu cầu Truy cập Tệp</string>
     <string name="tc4_menu_battery_optimization">Tắt Tối ưu hóa Pin</string>
     <string name="tc4_menu_shortcuts">Phím tắt</string>
+    <string name="tc4_menu_notification_permission">Yêu cầu Quyền Thông báo</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Trạng thái container</string>
+    <string name="tc4_notification_channel_desc">Hiển thị thông báo khi container đang chạy</string>
+    <string name="tc4_notification_starting_title">Đang khởi động container: %1$s</string>
+    <string name="tc4_notification_running_title">Container đang chạy: %1$s</string>
+    <string name="tc4_notification_running_text">Chạm để quay lại container</string>
+    <string name="tc4_notification_stop_action">Dừng</string>
+    <string name="tc4_notification_signal9_title">Container đã bị hệ thống chấm dứt</string>
+    <string name="tc4_notification_signal9_text">Chạm để xem giải pháp</string>
 
 
 </resources>

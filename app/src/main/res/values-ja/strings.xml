@@ -95,6 +95,10 @@
     <string name="tc4_settings_manage_files_desc">コンテナがAndroidファイルにアクセスすることを許可\n公式コンテナを使用する場合、Androidストレージは通常/mnt/sdcardにあります</string>
     <string name="tc4_settings_battery_title">バッテリー制限なし</string>
     <string name="tc4_settings_battery_desc">システムによってアプリが強制終了されるのを防ぐため、バッテリー最適化を無効にする</string>
+    <string name="tc4_settings_keep_awake_title">スリープを防止</string>
+    <string name="tc4_settings_keep_awake_desc">コンテナの実行中にウェイクロックを保持し、CPU のスリープを防ぎます</string>
+    <string name="tc4_settings_notification_permission_title">通知権限</string>
+    <string name="tc4_settings_notification_permission_desc">コンテナの実行中に常駐通知を表示して、コンテナを動作させ続けることを許可します</string>
 
     <string name="tc4_help_source_code_title">ソースコードリポジトリ</string>
     <string name="tc4_help_source_code_desc">コードのすべての行を確認できます。ドキュメントの取得、フィードバックなどもこちら。</string>
@@ -261,6 +265,17 @@
     <string name="tc4_menu_file_permission">ファイルアクセスをリクエスト</string>
     <string name="tc4_menu_battery_optimization">バッテリー最適化を無効にする</string>
     <string name="tc4_menu_shortcuts">ショートカット</string>
+    <string name="tc4_menu_notification_permission">通知権限をリクエスト</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">コンテナの状態</string>
+    <string name="tc4_notification_channel_desc">コンテナの実行中に通知を表示します</string>
+    <string name="tc4_notification_starting_title">コンテナを起動中: %1$s</string>
+    <string name="tc4_notification_running_title">コンテナ実行中: %1$s</string>
+    <string name="tc4_notification_running_text">タップしてコンテナに戻る</string>
+    <string name="tc4_notification_stop_action">停止</string>
+    <string name="tc4_notification_signal9_title">コンテナがシステムによって終了されました</string>
+    <string name="tc4_notification_signal9_text">タップして解決方法を確認</string>
 
 
 </resources>

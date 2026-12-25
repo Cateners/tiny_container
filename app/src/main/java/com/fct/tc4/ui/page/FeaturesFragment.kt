@@ -32,7 +32,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.fct.tc4.TinyMicrophone
+import com.fct.tc4.ContainerManager
 import com.fct.tc4.R
 import com.fct.tc4.databinding.Tc4FragmentFeaturesBinding
 import com.fct.tc4.databinding.Tc4FeatureAudioBinding
@@ -74,7 +74,7 @@ class FeaturesFragment : Fragment() {
         ActivityResultContracts.RequestPermission()
     ) { granted ->
         if (granted) {
-            TinyMicrophone.start()
+            ContainerManager.startMicrophone()
             viewModel.onEnabledToggle(micPendingIndex, true)
         } else {
             viewModel.onEnabledToggle(micPendingIndex, false)
@@ -146,7 +146,7 @@ class FeaturesFragment : Fragment() {
                     micPendingIndex = index
                     requestMicPermission.launch(Manifest.permission.RECORD_AUDIO)
                 } else {
-                    TinyMicrophone.stop()
+                    ContainerManager.stopMicrophone()
                     viewModel.onEnabledToggle(index, false)
                 }
             }

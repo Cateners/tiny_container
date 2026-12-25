@@ -106,6 +106,10 @@
     <string name="tc4_settings_manage_files_desc">السماح للحاوية بالوصول إلى ملفات أندرويد\nعند استخدام الحاويات الرسمية، يكون تخزين Android عادةً في /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">البطارية غير مقيدة</string>
     <string name="tc4_settings_battery_desc">تعطيل تحسين البطارية لمنع النظام من قتل التطبيق</string>
+    <string name="tc4_settings_keep_awake_title">إبقاء الجهاز مستيقظاً</string>
+    <string name="tc4_settings_keep_awake_desc">الاحتفاظ بقفل إيقاظ أثناء تشغيل الحاوية لمنع المعالج من الدخول في وضع السكون</string>
+    <string name="tc4_settings_notification_permission_title">إذن الإشعارات</string>
+    <string name="tc4_settings_notification_permission_desc">السماح بعرض إشعار دائم أثناء تشغيل الحاوية لتبقى قيد التشغيل</string>
 
     <!-- ==================== Help Page ==================== -->
     <string name="tc4_help_source_code_title">مستودع الكود المصدري</string>
@@ -298,6 +302,17 @@
     <string name="tc4_menu_file_permission">طلب الوصول إلى الملفات</string>
     <string name="tc4_menu_battery_optimization">تعطيل تحسين البطارية</string>
     <string name="tc4_menu_shortcuts">الاختصارات</string>
+    <string name="tc4_menu_notification_permission">طلب إذن الإشعارات</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">حالة الحاوية</string>
+    <string name="tc4_notification_channel_desc">يعرض إشعاراً أثناء تشغيل الحاوية</string>
+    <string name="tc4_notification_starting_title">جاري بدء تشغيل الحاوية: %1$s</string>
+    <string name="tc4_notification_running_title">الحاوية قيد التشغيل: %1$s</string>
+    <string name="tc4_notification_running_text">انقر للعودة إلى الحاوية</string>
+    <string name="tc4_notification_stop_action">إيقاف</string>
+    <string name="tc4_notification_signal9_title">تم إنهاء الحاوية بواسطة النظام</string>
+    <string name="tc4_notification_signal9_text">انقر لعرض الحل</string>
 
 
 </resources>

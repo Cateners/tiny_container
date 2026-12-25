@@ -96,6 +96,10 @@
     <string name="tc4_settings_manage_files_desc">Container den Zugriff auf Android-Dateien erlauben\nBei offiziellen Containern befindet sich der Android-Speicher normalerweise unter /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Akku uneingeschränkt</string>
     <string name="tc4_settings_battery_desc">Akkuoptimierung deaktivieren, um zu verhindern, dass die App vom System beendet wird</string>
+    <string name="tc4_settings_keep_awake_title">Wach halten</string>
+    <string name="tc4_settings_keep_awake_desc">Hält einen Wake-Lock, während der Container läuft, um zu verhindern, dass die CPU in den Ruhezustand geht</string>
+    <string name="tc4_settings_notification_permission_title">Benachrichtigungsberechtigung</string>
+    <string name="tc4_settings_notification_permission_desc">Erlaubt das Anzeigen einer dauerhaften Benachrichtigung, während der Container läuft, um ihn aktiv zu halten</string>
 
     <string name="tc4_help_source_code_title">Quellcode-Repository</string>
     <string name="tc4_help_source_code_desc">Sehen Sie jede Codezeile. Erhalten Sie Dokumentation, geben Sie Feedback und mehr.</string>
@@ -262,6 +266,17 @@
     <string name="tc4_menu_file_permission">Dateizugriff anfordern</string>
     <string name="tc4_menu_battery_optimization">Akkuoptimierung deaktivieren</string>
     <string name="tc4_menu_shortcuts">Verknüpfungen</string>
+    <string name="tc4_menu_notification_permission">Benachrichtigungsberechtigung anfordern</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Container-Status</string>
+    <string name="tc4_notification_channel_desc">Zeigt eine Benachrichtigung an, während ein Container läuft</string>
+    <string name="tc4_notification_starting_title">Container wird gestartet: %1$s</string>
+    <string name="tc4_notification_running_title">Container läuft: %1$s</string>
+    <string name="tc4_notification_running_text">Tippen, um zum Container zurückzukehren</string>
+    <string name="tc4_notification_stop_action">Stoppen</string>
+    <string name="tc4_notification_signal9_title">Container wurde vom System beendet</string>
+    <string name="tc4_notification_signal9_text">Tippen, um die Lösung anzuzeigen</string>
 
 
 </resources>

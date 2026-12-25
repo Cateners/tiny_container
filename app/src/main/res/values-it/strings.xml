@@ -95,6 +95,10 @@
     <string name="tc4_settings_manage_files_desc">Consenti al contenitore di accedere ai file Android\nCon i contenitori ufficiali, l\'archiviazione Android si trova solitamente in /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Batteria senza restrizioni</string>
     <string name="tc4_settings_battery_desc">Disabilita l\'ottimizzazione della batteria per evitare che l\'app venga terminata dal sistema</string>
+    <string name="tc4_settings_keep_awake_title">Mantieni sveglio</string>
+    <string name="tc4_settings_keep_awake_desc">Mantiene un wake lock durante l\'esecuzione del contenitore per impedire alla CPU di sospendersi</string>
+    <string name="tc4_settings_notification_permission_title">Autorizzazione notifiche</string>
+    <string name="tc4_settings_notification_permission_desc">Consente di mostrare una notifica persistente durante l\'esecuzione del contenitore per mantenerlo attivo</string>
 
     <string name="tc4_help_source_code_title">Repository del codice sorgente</string>
     <string name="tc4_help_source_code_desc">Vedi ogni riga di codice. Ottieni documentazione, dai feedback e altro ancora.</string>
@@ -261,6 +265,17 @@
     <string name="tc4_menu_file_permission">Richiedi accesso ai file</string>
     <string name="tc4_menu_battery_optimization">Disabilita ottimizzazione batteria</string>
     <string name="tc4_menu_shortcuts">Scorciatoie</string>
+    <string name="tc4_menu_notification_permission">Richiedi autorizzazione notifiche</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Stato del contenitore</string>
+    <string name="tc4_notification_channel_desc">Mostra una notifica mentre un contenitore è in esecuzione</string>
+    <string name="tc4_notification_starting_title">Avvio del contenitore: %1$s</string>
+    <string name="tc4_notification_running_title">Contenitore in esecuzione: %1$s</string>
+    <string name="tc4_notification_running_text">Tocca per tornare al contenitore</string>
+    <string name="tc4_notification_stop_action">Arresta</string>
+    <string name="tc4_notification_signal9_title">Il contenitore è stato terminato dal sistema</string>
+    <string name="tc4_notification_signal9_text">Tocca per vedere la soluzione</string>
 
 
 </resources>

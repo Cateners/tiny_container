@@ -105,6 +105,10 @@
     <string name="tc4_settings_manage_files_desc">允许在容器中访问安卓文件\n使用官方容器时，安卓存储空间通常在/mnt/sdcard</string>
     <string name="tc4_settings_battery_title">电池无限制</string>
     <string name="tc4_settings_battery_desc">关闭电池优化，防止软件被系统杀死</string>
+    <string name="tc4_settings_keep_awake_title">保持唤醒</string>
+    <string name="tc4_settings_keep_awake_desc">容器运行期间持有唤醒锁，防止 CPU 休眠</string>
+    <string name="tc4_settings_notification_permission_title">通知权限</string>
+    <string name="tc4_settings_notification_permission_desc">允许在容器运行时显示常驻通知以保活</string>
 
     <!-- ==================== Help Page ==================== -->
     <string name="tc4_help_source_code_title">前往代码仓库</string>
@@ -296,6 +300,17 @@
     <string name="tc4_menu_import_container">导入新容器</string>
     <string name="tc4_menu_file_permission">申请文件访问权限</string>
     <string name="tc4_menu_battery_optimization">关闭电池优化</string>
+    <string name="tc4_menu_notification_permission">申请通知权限</string>
     <string name="tc4_menu_shortcuts">快捷方式</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">容器状态</string>
+    <string name="tc4_notification_channel_desc">在容器运行期间显示通知</string>
+    <string name="tc4_notification_starting_title">正在启动容器：%1$s</string>
+    <string name="tc4_notification_running_title">容器运行中：%1$s</string>
+    <string name="tc4_notification_running_text">点击返回容器</string>
+    <string name="tc4_notification_stop_action">停止</string>
+    <string name="tc4_notification_signal9_title">容器已被系统终止</string>
+    <string name="tc4_notification_signal9_text">点击查看解决方案</string>
 
 </resources>

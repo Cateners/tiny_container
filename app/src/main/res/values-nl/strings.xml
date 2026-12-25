@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Container toegang geven tot Android-bestanden\nBij officiële containers staat de Android-opslag meestal onder /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Batterij onbeperkt</string>
     <string name="tc4_settings_battery_desc">Batterijoptimalisatie uitschakelen om te voorkomen dat de app door het systeem wordt beëindigd</string>
+    <string name="tc4_settings_keep_awake_title">Wakker houden</string>
+    <string name="tc4_settings_keep_awake_desc">Houdt een wake-lock vast terwijl de container draait om te voorkomen dat de CPU in slaapstand gaat</string>
+    <string name="tc4_settings_notification_permission_title">Toestemming voor meldingen</string>
+    <string name="tc4_settings_notification_permission_desc">Sta toe dat een permanente melding wordt weergegeven terwijl de container draait om deze actief te houden</string>
     <string name="tc4_help_source_code_title">Broncode-repository</string>
     <string name="tc4_help_source_code_desc">Zie elke regel code. Krijg documentatie, geef feedback en meer.</string>
     <string name="tc4_help_releases_title">Release-pagina</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Bestandstoegang aanvragen</string>
     <string name="tc4_menu_battery_optimization">Batterijoptimalisatie uitschakelen</string>
     <string name="tc4_menu_shortcuts">Snelkoppelingen</string>
+    <string name="tc4_menu_notification_permission">Toestemming voor meldingen aanvragen</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Containerstatus</string>
+    <string name="tc4_notification_channel_desc">Toont een melding terwijl een container draait</string>
+    <string name="tc4_notification_starting_title">Container wordt gestart: %1$s</string>
+    <string name="tc4_notification_running_title">Container draait: %1$s</string>
+    <string name="tc4_notification_running_text">Tik om terug te keren naar de container</string>
+    <string name="tc4_notification_stop_action">Stoppen</string>
+    <string name="tc4_notification_signal9_title">Container is door het systeem beëindigd</string>
+    <string name="tc4_notification_signal9_text">Tik om de oplossing te bekijken</string>
 
 
 </resources>

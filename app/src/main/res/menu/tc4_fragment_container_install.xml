@@ -14,4 +14,11 @@
         android:icon="@drawable/battery_share_24dp_eaddff_fill0_wght400_grad0_opsz24"
         app:iconTint="?attr/colorControlNormal"
         app:showAsAction="ifRoom|withText" />
+
+    <item
+        android:id="@+id/notification"
+        android:title="@string/tc4_menu_notification_permission"
+        android:icon="@drawable/notification_settings_24dp_ffffff_fill0_wght400_grad0_opsz24"
+        app:iconTint="?attr/colorControlNormal"
+        app:showAsAction="ifRoom|withText" />
 </menu>

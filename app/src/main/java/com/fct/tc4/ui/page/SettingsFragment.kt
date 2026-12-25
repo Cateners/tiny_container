@@ -93,6 +93,11 @@ class SettingsFragment : Fragment() {
         }
     }
 
+    override fun onResume() {
+        super.onResume()
+        viewModel.refresh()
+    }
+
     private fun handleAction(item: ActionSetting) {
         when (item.id) {
             "launcher_shortcut" -> {
@@ -121,6 +126,13 @@ class SettingsFragment : Fragment() {
                 startActivity(
                     Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
                         data = Uri.parse("package:${requireContext().packageName}")
+                    }
+                )
+            }
+            "notification_permission" -> {
+                startActivity(
+                    Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).apply {
+                        putExtra(Settings.EXTRA_APP_PACKAGE, requireContext().packageName)
                     }
                 )
             }

@@ -96,6 +96,10 @@
     <string name="tc4_settings_manage_files_desc">Povolit kontejneru přístup k souborům Androidu\nPři použití oficiálních kontejnerů je úložiště Android obvykle na /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Neomezená baterie</string>
     <string name="tc4_settings_battery_desc">Zakázat optimalizaci baterie, aby aplikace nebyla ukončena systémem</string>
+    <string name="tc4_settings_keep_awake_title">Zabránit uspání</string>
+    <string name="tc4_settings_keep_awake_desc">Po dobu běhu kontejneru držet wake lock, aby nedošlo k uspání CPU</string>
+    <string name="tc4_settings_notification_permission_title">Oprávnění k oznámením</string>
+    <string name="tc4_settings_notification_permission_desc">Povolit zobrazení trvalého oznámení po dobu běhu kontejneru, aby zůstal aktivní</string>
 
     <string name="tc4_help_source_code_title">Repozitář zdrojového kódu</string>
     <string name="tc4_help_source_code_desc">Podívejte se na každý řádek kódu. Získejte dokumentaci, zpětnou vazbu a další.</string>
@@ -262,6 +266,17 @@
     <string name="tc4_menu_file_permission">Požádat o přístup k souborům</string>
     <string name="tc4_menu_battery_optimization">Zakázat optimalizaci baterie</string>
     <string name="tc4_menu_shortcuts">Zkratky</string>
+    <string name="tc4_menu_notification_permission">Požádat o oprávnění k oznámením</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Stav kontejneru</string>
+    <string name="tc4_notification_channel_desc">Zobrazuje oznámení po dobu běhu kontejneru</string>
+    <string name="tc4_notification_starting_title">Spouštění kontejneru: %1$s</string>
+    <string name="tc4_notification_running_title">Kontejner běží: %1$s</string>
+    <string name="tc4_notification_running_text">Klepnutím se vrátíte ke kontejneru</string>
+    <string name="tc4_notification_stop_action">Zastavit</string>
+    <string name="tc4_notification_signal9_title">Kontejner byl ukončen systémem</string>
+    <string name="tc4_notification_signal9_text">Klepnutím zobrazíte řešení</string>
 
 
 </resources>

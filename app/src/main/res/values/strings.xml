@@ -105,6 +105,10 @@
     <string name="tc4_settings_manage_files_desc">Allow the container to access Android files\nWhen using official containers, Android storage is usually at /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Battery Unrestricted</string>
     <string name="tc4_settings_battery_desc">Disable battery optimization to prevent the app from being killed by the system</string>
+    <string name="tc4_settings_keep_awake_title">Keep Awake</string>
+    <string name="tc4_settings_keep_awake_desc">Hold a wake lock while the container is running to prevent CPU sleep</string>
+    <string name="tc4_settings_notification_permission_title">Notification Permission</string>
+    <string name="tc4_settings_notification_permission_desc">Allow a persistent notification to be displayed while the container is running to keep it alive</string>
 
     <!-- ==================== Help Page ==================== -->
     <string name="tc4_help_source_code_title">Source Code Repository</string>
@@ -296,7 +300,18 @@
     <string name="tc4_menu_import_container">Import Container</string>
     <string name="tc4_menu_file_permission">Request File Access</string>
     <string name="tc4_menu_battery_optimization">Disable Battery Optimization</string>
+    <string name="tc4_menu_notification_permission">Request Notification Permission</string>
     <string name="tc4_menu_shortcuts">Shortcuts</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Container status</string>
+    <string name="tc4_notification_channel_desc">Shows a notification while a container is running</string>
+    <string name="tc4_notification_starting_title">Starting container: %1$s</string>
+    <string name="tc4_notification_running_title">Container running: %1$s</string>
+    <string name="tc4_notification_running_text">Tap to return to the container</string>
+    <string name="tc4_notification_stop_action">Stop</string>
+    <string name="tc4_notification_signal9_title">Container was terminated by the system</string>
+    <string name="tc4_notification_signal9_text">Tap to view the solution</string>
 
     <!-- ==================== Non-translatable ==================== -->
     <string-array name="tc4_container_code_denylist" translatable="false">

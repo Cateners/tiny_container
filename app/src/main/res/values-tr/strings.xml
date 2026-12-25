@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Konteynerin Android dosyalarına erişmesine izin ver\nResmî konteynerler kullanırken Android depolama genellikle /mnt/sdcard konumundadır</string>
     <string name="tc4_settings_battery_title">Pil Sınırsız</string>
     <string name="tc4_settings_battery_desc">Uygulamanın sistem tarafından sonlandırılmasını önlemek için pil optimizasyonunu devre dışı bırak</string>
+    <string name="tc4_settings_keep_awake_title">Uyanık Tut</string>
+    <string name="tc4_settings_keep_awake_desc">CPU\'nun uyumasını önlemek için konteyner çalışırken bir uyandırma kilidi (wake lock) tutar</string>
+    <string name="tc4_settings_notification_permission_title">Bildirim İzni</string>
+    <string name="tc4_settings_notification_permission_desc">Konteyneri canlı tutmak için konteyner çalışırken kalıcı bir bildirimin gösterilmesine izin ver</string>
     <string name="tc4_help_source_code_title">Kaynak Kod Deposu</string>
     <string name="tc4_help_source_code_desc">Her kod satırını görün. Belgeleri alın, geri bildirim verin ve daha fazlası.</string>
     <string name="tc4_help_releases_title">Sürüm Sayfası</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Dosya Erişimi İste</string>
     <string name="tc4_menu_battery_optimization">Pil Optimizasyonunu Devre Dışı Bırak</string>
     <string name="tc4_menu_shortcuts">Kısayollar</string>
+    <string name="tc4_menu_notification_permission">Bildirim İzni İste</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Konteyner durumu</string>
+    <string name="tc4_notification_channel_desc">Bir konteyner çalışırken bildirim gösterir</string>
+    <string name="tc4_notification_starting_title">Konteyner başlatılıyor: %1$s</string>
+    <string name="tc4_notification_running_title">Konteyner çalışıyor: %1$s</string>
+    <string name="tc4_notification_running_text">Konteynere dönmek için dokun</string>
+    <string name="tc4_notification_stop_action">Durdur</string>
+    <string name="tc4_notification_signal9_title">Konteyner sistem tarafından sonlandırıldı</string>
+    <string name="tc4_notification_signal9_text">Çözümü görüntülemek için dokun</string>
 
 
 </resources>

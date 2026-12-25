@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Permitir que o contêiner acesse arquivos do Android\nCom contêineres oficiais, o armazenamento do Android geralmente fica em /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Bateria Sem Restrições</string>
     <string name="tc4_settings_battery_desc">Desativar a otimização da bateria para evitar que o aplicativo seja encerrado pelo sistema</string>
+    <string name="tc4_settings_keep_awake_title">Manter desperto</string>
+    <string name="tc4_settings_keep_awake_desc">Mantém um wake lock enquanto o contêiner está em execução para evitar que a CPU entre em suspensão</string>
+    <string name="tc4_settings_notification_permission_title">Permissão de Notificações</string>
+    <string name="tc4_settings_notification_permission_desc">Permitir que uma notificação persistente seja exibida enquanto o contêiner está em execução para mantê-lo ativo</string>
     <string name="tc4_help_source_code_title">Repositório de Código-Fonte</string>
     <string name="tc4_help_source_code_desc">Veja cada linha de código. Obtenha documentação, dê feedback e muito mais.</string>
     <string name="tc4_help_releases_title">Página de Versões</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Solicitar Acesso a Arquivos</string>
     <string name="tc4_menu_battery_optimization">Desativar Otimização da Bateria</string>
     <string name="tc4_menu_shortcuts">Atalhos</string>
+    <string name="tc4_menu_notification_permission">Solicitar Permissão de Notificações</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Status do contêiner</string>
+    <string name="tc4_notification_channel_desc">Exibe uma notificação enquanto um contêiner está em execução</string>
+    <string name="tc4_notification_starting_title">Iniciando contêiner: %1$s</string>
+    <string name="tc4_notification_running_title">Contêiner em execução: %1$s</string>
+    <string name="tc4_notification_running_text">Toque para retornar ao contêiner</string>
+    <string name="tc4_notification_stop_action">Parar</string>
+    <string name="tc4_notification_signal9_title">O contêiner foi encerrado pelo sistema</string>
+    <string name="tc4_notification_signal9_text">Toque para ver a solução</string>
 
 
 </resources>

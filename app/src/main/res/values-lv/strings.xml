@@ -86,6 +86,10 @@
     <string name="tc4_settings_manage_files_desc">Ļaut konteineram piekļūt Android failiem\nIzmantojot oficiālos konteinerus, Android krātuve parasti atrodas /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Akumulators neierobežots</string>
     <string name="tc4_settings_battery_desc">Atspējot akumulatora optimizāciju, lai novērstu, ka sistēma iznīcina lietotni</string>
+    <string name="tc4_settings_keep_awake_title">Saglabāt nomodā</string>
+    <string name="tc4_settings_keep_awake_desc">Konteinera darbības laikā turēt pamošanās slēdzeni (wake lock), lai novērstu CPU aizmigšanu</string>
+    <string name="tc4_settings_notification_permission_title">Paziņojumu atļauja</string>
+    <string name="tc4_settings_notification_permission_desc">Atļaut rādīt pastāvīgu paziņojumu konteinera darbības laikā, lai saglabātu tā darbību</string>
     <string name="tc4_help_source_code_title">Pirmkoda repozitorijs</string>
     <string name="tc4_help_source_code_desc">Redziet katru koda rindu. Iegūstiet dokumentāciju, sniedziet atsauksmes un vairāk.</string>
     <string name="tc4_help_releases_title">Izlaidumu lapa</string>
@@ -226,6 +230,17 @@
     <string name="tc4_menu_file_permission">Pieprasīt failu piekļuvi</string>
     <string name="tc4_menu_battery_optimization">Atspējot akumulatora optimizāciju</string>
     <string name="tc4_menu_shortcuts">Īsceļi</string>
+    <string name="tc4_menu_notification_permission">Pieprasīt paziņojumu atļauju</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Konteinera statuss</string>
+    <string name="tc4_notification_channel_desc">Rāda paziņojumu konteinera darbības laikā</string>
+    <string name="tc4_notification_starting_title">Sāk konteineru: %1$s</string>
+    <string name="tc4_notification_running_title">Konteiners darbojas: %1$s</string>
+    <string name="tc4_notification_running_text">Pieskarieties, lai atgrieztos konteinerā</string>
+    <string name="tc4_notification_stop_action">Apturēt</string>
+    <string name="tc4_notification_signal9_title">Sistēma izbeidza konteineru</string>
+    <string name="tc4_notification_signal9_text">Pieskarieties, lai skatītu risinājumu</string>
 
 
 </resources>

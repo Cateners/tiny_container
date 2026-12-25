@@ -19,19 +19,76 @@ package com.fct.tc4.ui.main
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
+import com.fct.tc4.ContainerManager
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-class MainViewModel(application: Application) : AndroidViewModel(application) {
-    private val _screen = MutableStateFlow<Screen>(Screen.Init)
+class MainViewModel(
+    application: Application,
+    private val savedStateHandle: SavedStateHandle
+) : AndroidViewModel(application) {
+
+    private val _screen = MutableStateFlow<Screen>(restoreScreen())
     val screen: StateFlow<Screen> = _screen.asStateFlow()
 
     fun navigateTo(target: Screen) {
         viewModelScope.launch {
+            persistScreen(target)
             _screen.value = target
+        }
+    }
+
+    private fun persistScreen(target: Screen) {
+        when (target) {
+            Screen.Init -> {
+                savedStateHandle[KEY_TYPE] = TYPE_INIT
+            }
+            Screen.ContainerManage -> {
+                savedStateHandle[KEY_TYPE] = TYPE_MANAGE
+                savedStateHandle.remove<String>(KEY_CODE)
+                savedStateHandle.remove<String>(KEY_WEBPAGE)
+            }
+            is Screen.ContainerInstall -> {
+                savedStateHandle[KEY_TYPE] = TYPE_INSTALL
+                savedStateHandle[KEY_CODE] = target.code
+                savedStateHandle[KEY_WEBPAGE] = target.webpage
+            }
+            is Screen.ContainerMain -> {
+                savedStateHandle[KEY_TYPE] = TYPE_MAIN
+                savedStateHandle[KEY_CODE] = target.code
+                savedStateHandle.remove<String>(KEY_WEBPAGE)
+            }
+        }
+    }
+
+    private fun restoreScreen(): Screen {
+        val type = savedStateHandle.get<String>(KEY_TYPE)
+        val activeCode = ContainerManager.activeCode
+        return when (type) {
+            TYPE_INSTALL -> Screen.ContainerInstall(
+                code = savedStateHandle.get<String>(KEY_CODE) ?: "",
+                webpage = savedStateHandle.get<String>(KEY_WEBPAGE)
+            )
+            TYPE_MAIN -> {
+                val code = savedStateHandle.get<String>(KEY_CODE) ?: ""
+                if (code.isNotEmpty() && activeCode == code) {
+                    Screen.ContainerMain(code)
+                } else if (activeCode != null) {
+                    Screen.ContainerMain(activeCode)
+                } else {
+                    Screen.ContainerManage
+                }
+            }
+            TYPE_MANAGE -> {
+                if (activeCode != null) Screen.ContainerMain(activeCode)
+                else Screen.ContainerManage
+            }
+            TYPE_INIT -> Screen.Init
+            else -> Screen.Init
         }
     }
 
@@ -57,9 +114,18 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     // ================ 待执行的捷径命令（内存临时态） ================
 
     companion object {
+        private const val KEY_TYPE = "screen_type"
+        private const val KEY_CODE = "screen_code"
+        private const val KEY_WEBPAGE = "screen_webpage"
+
+        private const val TYPE_INIT = "init"
+        private const val TYPE_MANAGE = "manage"
+        private const val TYPE_INSTALL = "install"
+        private const val TYPE_MAIN = "main"
+
         /**
          * 桌面捷径启动时，如果容器未运行，先暂存命令，
-         * 等 ContainerMainViewModel 初始化完成后发送。
+         * 等容器进入 Running 状态后发送。
          */
         @Volatile
         var pendingCommandCode: String? = null

@@ -96,6 +96,10 @@
     <string name="tc4_settings_manage_files_desc">ڕێگەدان بە کۆنتێنەر بۆ دەستگەیشتن بە فایلەکانی ئەندرۆید\nکاتێک کۆنتێنەری فەرمی بەکاردەهێنیت، هەڵگرتنی ئەندرۆید بەزۆری لە /mnt/sdcard دایە</string>
     <string name="tc4_settings_battery_title">پاتری بێسنوور</string>
     <string name="tc4_settings_battery_desc">ناچالاککردنی باشترکردنی پاتری بۆ ڕێگری لە کوشتنی ئەپ لەلایەن سیستەمەوە</string>
+    <string name="tc4_settings_keep_awake_title">هێشتنەوەی بەخەبەر</string>
+    <string name="tc4_settings_keep_awake_desc">گرتنی قفڵی بەخەبەرھێنانەوە (wake lock) لە کاتی کارکردنی کۆنتێنەر بۆ ڕێگری لە خەوتنی CPU</string>
+    <string name="tc4_settings_notification_permission_title">مۆڵەتی ئاگادارکردنەوە</string>
+    <string name="tc4_settings_notification_permission_desc">ڕێگەدان بە پیشاندانی ئاگادارکردنەوەیەکی هەمیشەیی لە کاتی کارکردنی کۆنتێنەر بۆ هێشتنەوەی لە کارکردن</string>
 
     <string name="tc4_help_source_code_title">کۆگای کۆدی سەرچاوە</string>
     <string name="tc4_help_source_code_desc">هەموو هێڵێکی کۆد ببینە. بەڵگەنامە وەربگرە، فیدباک بدە و زیاتر.</string>
@@ -262,6 +266,17 @@
     <string name="tc4_menu_file_permission">داواکردنی دەستگەیشتن بە فایل</string>
     <string name="tc4_menu_battery_optimization">ناچالاککردنی باشترکردنی پاتری</string>
     <string name="tc4_menu_shortcuts">کورتەڕێکان</string>
+    <string name="tc4_menu_notification_permission">داواکردنی مۆڵەتی ئاگادارکردنەوە</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">دۆخی کۆنتێنەر</string>
+    <string name="tc4_notification_channel_desc">ئاگادارکردنەوەیەک پیشان دەدات لە کاتی کارکردنی کۆنتێنەر</string>
+    <string name="tc4_notification_starting_title">دەستپێکردنی کۆنتێنەر: %1$s</string>
+    <string name="tc4_notification_running_title">کۆنتێنەر کاردەکات: %1$s</string>
+    <string name="tc4_notification_running_text">داگرە بۆ گەڕانەوە بۆ کۆنتێنەر</string>
+    <string name="tc4_notification_stop_action">وەستاندن</string>
+    <string name="tc4_notification_signal9_title">کۆنتێنەر لەلایەن سیستەمەوە کۆتایی پێهێنرا</string>
+    <string name="tc4_notification_signal9_text">داگرە بۆ بینینی چارەسەر</string>
 
 
 </resources>

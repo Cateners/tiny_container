@@ -80,13 +80,15 @@ object Global {
         get() = sharedPrefs.getBoolean("auto_check_update", true)
         set(value) = sharedPrefs.edit { putBoolean("auto_check_update", value) }
 
+    var keepAwake: Boolean
+        get() = sharedPrefs.getBoolean("keep_awake", true)
+        set(value) = sharedPrefs.edit { putBoolean("keep_awake", value) }
+
     lateinit var appContext: Context
 
     var terminalSession: TerminalSession? = null
         private set
 
-
-    var onSessionSignal9: (() -> Unit)? = null
 
     private val _screenUpdateEvent = MutableSharedFlow<Unit>(extraBufferCapacity = 64)
     val screenUpdateEvent: SharedFlow<Unit> = _screenUpdateEvent.asSharedFlow()

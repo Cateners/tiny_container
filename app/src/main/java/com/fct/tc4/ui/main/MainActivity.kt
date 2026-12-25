@@ -36,7 +36,11 @@ import androidx.fragment.app.commit
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
+import com.fct.tc4.ContainerManager
+import com.fct.tc4.ContainerRunState
+import com.fct.tc4.ContainerService
 import com.fct.tc4.R
+import com.fct.tc4.activeCode
 import com.fct.tc4.databinding.Tc4ActivityMainBinding
 import com.fct.tc4.ui.misc.WipeLayout
 import com.fct.tc4.ui.page.ContainerInstallFragment
@@ -46,7 +50,6 @@ import com.fct.tc4.ui.misc.Global
 import com.fct.tc4.ui.page.TerminalFragment
 import com.fct.tc4.ui.page.ContainerManageViewModel
 import com.google.android.material.snackbar.Snackbar
-import com.termux.x11.CmdEntryPointService
 import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -57,9 +60,19 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: Tc4ActivityMainBinding
     private val viewModel: MainViewModel by viewModels()
 
+    /** 通知“停止”动作触发，等待 ContainerMainFragment 弹出退出确认框 */
+    private var pendingExitConfirm = false
+
+    /** 是否观察到当前容器曾处于启动/运行状态，用于判断意外结束 */
+    private var observedActive = false
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        pendingExitConfirm = savedInstanceState?.getBoolean(KEY_PENDING_EXIT_CONFIRM, false) ?: false
+        if (ContainerManager.activeCode == null) {
+            pendingExitConfirm = false
+        }
         enableEdgeToEdge()
         binding = Tc4ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
@@ -95,11 +108,31 @@ class MainActivity : AppCompatActivity() {
                         }
                     }
                 }
+                launch {
+                    ContainerManager.runState.collect { state ->
+                        val screen = viewModel.screen.value
+                        val active = state.activeCode
+                        if (screen is MainViewModel.Screen.ContainerMain) {
+                            if (active == screen.code) {
+                                observedActive = true
+                            } else if (active == null && observedActive) {
+                                observedActive = false
+                                viewModel.navigateTo(MainViewModel.Screen.ContainerManage)
+                            }
+                        } else {
+                            observedActive = false
+                        }
+                    }
+                }
             }
         }
 
         if (savedInstanceState == null) {
             resolveIntentAction(intent)
+        } else if (viewModel.screen.value is MainViewModel.Screen.Init) {
+            resolveIntentAction(intent)
+        } else if (intent?.action == ACTION_STOP_CONTAINER_CONFIRM) {
+            onStopContainerConfirmLaunch()
         }
 
         // 拦截返回键：终端打开时走动画退出，不直接弹出后栈
@@ -181,13 +214,31 @@ class MainActivity : AppCompatActivity() {
                 fragment?.onBatteryAction()
                 true
             }
+            R.id.notification -> {
+                val fragment = supportFragmentManager.findFragmentByTag("ContainerInstall") as? ContainerInstallFragment
+                fragment?.onNotificationAction()
+                true
+            }
             else -> super.onOptionsItemSelected(item)
         }
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        setIntent(intent)
         resolveIntentAction(intent)
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putBoolean(KEY_PENDING_EXIT_CONFIRM, pendingExitConfirm)
+    }
+
+    /** ContainerMainFragment 消费通知停止动作带来的退出确认请求 */
+    fun consumePendingExitConfirm(): Boolean {
+        val result = pendingExitConfirm
+        pendingExitConfirm = false
+        return result
     }
 
     private fun showFragmentForScreen(screen: MainViewModel.Screen) {
@@ -209,6 +260,16 @@ class MainActivity : AppCompatActivity() {
                 tag = "ContainerInstall"
             }
             is MainViewModel.Screen.ContainerMain -> {
+                val active = ContainerManager.activeCode
+                if (active != null && active != screen.code) {
+                    viewModel.navigateTo(MainViewModel.Screen.ContainerManage)
+                    return
+                }
+                if (active == null) {
+                    ContainerService.start(applicationContext, screen.code)
+                } else if (ContainerManager.runState.value is ContainerRunState.Running) {
+                    observedActive = true
+                }
                 fragment = ContainerMainFragment().apply {
                     arguments = Bundle().apply {
                         putString("code", screen.code)
@@ -249,6 +310,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun resolveIntentAction(intent: Intent?) {
         when (intent?.action) {
+            ACTION_STOP_CONTAINER_CONFIRM -> onStopContainerConfirmLaunch()
             Intent.ACTION_MAIN -> onNormalLaunch()
             Intent.ACTION_SEND, Intent.ACTION_SEND_MULTIPLE -> onImportFile(intent)
             ACTION_SHORTCUT -> onShortcutLaunch(intent)
@@ -256,9 +318,58 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private fun onStopContainerConfirmLaunch() {
+        // 清除 action，避免 Activity 旋转重建时重复触发
+        intent?.let { it.action = null }
+        val code = ContainerManager.activeCode
+        if (code == null) {
+            if (viewModel.screen.value is MainViewModel.Screen.Init) {
+                onNormalLaunch()
+            }
+            return
+        }
+        val screen = viewModel.screen.value
+        when (screen) {
+            is MainViewModel.Screen.Init,
+            is MainViewModel.Screen.ContainerManage -> {
+                pendingExitConfirm = true
+                viewModel.navigateTo(MainViewModel.Screen.ContainerMain(code))
+            }
+            is MainViewModel.Screen.ContainerMain -> {
+                if (screen.code == code) {
+                    val fragment = supportFragmentManager.findFragmentByTag("ContainerMain") as? ContainerMainFragment
+                    if (fragment?.view != null) {
+                        fragment.showExitConfirmDialog()
+                    } else {
+                        pendingExitConfirm = true
+                    }
+                } else {
+                    pendingExitConfirm = true
+                    viewModel.navigateTo(MainViewModel.Screen.ContainerMain(code))
+                }
+            }
+            is MainViewModel.Screen.ContainerInstall -> {
+                // 安装过程中不打断当前流程
+            }
+        }
+    }
+
     private fun onNormalLaunch() {
         // 已完成初始导航，不再重复导航（singleTask 下 onNewIntent 可能再次触发 ACTION_MAIN）
-        if (viewModel.screen.value !is MainViewModel.Screen.Init) return
+        if (viewModel.screen.value !is MainViewModel.Screen.Init) {
+            val current = viewModel.screen.value
+            val active = ContainerManager.activeCode
+            if (current is MainViewModel.Screen.ContainerManage && active != null) {
+                viewModel.navigateTo(MainViewModel.Screen.ContainerMain(active))
+            }
+            return
+        }
+
+        val activeCode = ContainerManager.activeCode
+        if (activeCode != null) {
+            viewModel.navigateTo(MainViewModel.Screen.ContainerMain(activeCode))
+            return
+        }
 
         if (!Global.isFirstLaunchDone && Global.hasBuiltInRootfs() && Global.installedContainers.isEmpty()) {
             val containerViewModel: ContainerManageViewModel by viewModels()
@@ -356,20 +467,45 @@ class MainActivity : AppCompatActivity() {
         }
 
         val screen = viewModel.screen.value
+        val active = ContainerManager.activeCode
+        val running = ContainerManager.runState.value as? ContainerRunState.Running
+        if (active != null && active != code) {
+            Snackbar.make(binding.root, R.string.tc4_shortcut_another_running, Snackbar.LENGTH_SHORT).show()
+            if (screen is MainViewModel.Screen.Init) {
+                onNormalLaunch()
+            }
+            return
+        }
 
         when (screen) {
             is MainViewModel.Screen.Init,
             is MainViewModel.Screen.ContainerManage -> {
-                MainViewModel.pendingCommandCode = code
-                MainViewModel.pendingCommandText = command
-                viewModel.navigateTo(MainViewModel.Screen.ContainerMain(code))
+                if (running?.code == code) {
+                    // 容器已在运行，只是任务被移除后重新拉起：直接发送命令并进入图形界面
+                    Global.sendCommand(command)
+                    viewModel.navigateTo(MainViewModel.Screen.ContainerMain(code))
+                    lifecycleScope.launch {
+                        delay(100)
+                        (supportFragmentManager.findFragmentByTag("ContainerMain") as? ContainerMainFragment)?.onEnterGui()
+                    }
+                } else {
+                    MainViewModel.pendingCommandCode = code
+                    MainViewModel.pendingCommandText = command
+                    viewModel.navigateTo(MainViewModel.Screen.ContainerMain(code))
+                }
             }
             is MainViewModel.Screen.ContainerMain -> {
                 if (screen.code == code) {
-                    Global.sendCommand(command)
-                    lifecycleScope.launch {
-                        delay(32)
-                        (supportFragmentManager.findFragmentByTag("ContainerMain") as? ContainerMainFragment)?.onEnterGui()
+                    if (running?.code == code) {
+                        Global.sendCommand(command)
+                        lifecycleScope.launch {
+                            delay(32)
+                            (supportFragmentManager.findFragmentByTag("ContainerMain") as? ContainerMainFragment)?.onEnterGui()
+                        }
+                    } else {
+                        // 容器仍在启动中：暂存命令，待进入 Running 后由 ContainerMainViewModel 发送
+                        MainViewModel.pendingCommandCode = code
+                        MainViewModel.pendingCommandText = command
                     }
                 } else {
                     Snackbar.make(binding.root, R.string.tc4_shortcut_another_running, Snackbar.LENGTH_SHORT).show()
@@ -379,16 +515,9 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    override fun onDestroy() {
-        super.onDestroy()
-        if (!isChangingConfigurations) {
-            startService(Intent(
-                this, CmdEntryPointService::class.java
-            ).apply { action = CmdEntryPointService.ACTION_STOP })
-        }
-    }
-
     companion object {
         const val ACTION_SHORTCUT = "com.fct.tc4.action.SHORTCUT"
+        const val ACTION_STOP_CONTAINER_CONFIRM = "com.fct.tc4.action.STOP_CONTAINER_CONFIRM"
+        private const val KEY_PENDING_EXIT_CONFIRM = "pending_exit_confirm"
     }
 }

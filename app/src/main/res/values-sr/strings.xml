@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">Дозволи контејнеру приступ Android датотекама\nПри коришћењу званичних контејнера, Android складиште је обично на /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Батерија без ограничења</string>
     <string name="tc4_settings_battery_desc">Онемогући оптимизацију батерије да бисте спречили да систем убије апликацију</string>
+    <string name="tc4_settings_keep_awake_title">Спречи спавање</string>
+    <string name="tc4_settings_keep_awake_desc">Држи закључавање буђења (wake lock) док контејнер ради како би спречио спавање CPU-а</string>
+    <string name="tc4_settings_notification_permission_title">Дозвола за обавештења</string>
+    <string name="tc4_settings_notification_permission_desc">Дозволи приказивање сталног обавештења док контејнер ради како би остао активан</string>
     <string name="tc4_help_source_code_title">Спремиште изворног кода</string>
     <string name="tc4_help_source_code_desc">Погледајте сваку линију кода. Добијте документацију, дајте повратне информације и још много тога.</string>
     <string name="tc4_help_releases_title">Страница издања</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">Затражи приступ датотекама</string>
     <string name="tc4_menu_battery_optimization">Онемогући оптимизацију батерије</string>
     <string name="tc4_menu_shortcuts">Пречице</string>
+    <string name="tc4_menu_notification_permission">Затражи дозволу за обавештења</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Статус контејнера</string>
+    <string name="tc4_notification_channel_desc">Приказује обавештење док контејнер ради</string>
+    <string name="tc4_notification_starting_title">Покретање контејнера: %1$s</string>
+    <string name="tc4_notification_running_title">Контејнер ради: %1$s</string>
+    <string name="tc4_notification_running_text">Додирните да се вратите на контејнер</string>
+    <string name="tc4_notification_stop_action">Заустави</string>
+    <string name="tc4_notification_signal9_title">Систем је зауставио контејнер</string>
+    <string name="tc4_notification_signal9_text">Додирните да видите решење</string>
 
 
 </resources>

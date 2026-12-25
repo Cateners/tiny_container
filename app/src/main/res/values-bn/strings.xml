@@ -106,6 +106,10 @@
     <string name="tc4_settings_manage_files_desc">কন্টেইনারকে অ্যান্ড্রয়েড ফাইল অ্যাক্সেস করার অনুমতি দিন\nঅফিসিয়াল কন্টেইনার ব্যবহার করলে, অ্যান্ড্রয়েড স্টোরেজ সাধারণত /mnt/sdcard-এ থাকে</string>
     <string name="tc4_settings_battery_title">ব্যাটারি সীমাহীন</string>
     <string name="tc4_settings_battery_desc">অ্যাপকে সিস্টেম দ্বারা কিল হওয়া থেকে রক্ষা করতে ব্যাটারি অপ্টিমাইজেশন নিষ্ক্রিয় করুন</string>
+    <string name="tc4_settings_keep_awake_title">জাগ্রত রাখুন</string>
+    <string name="tc4_settings_keep_awake_desc">CPU ঘুমানো থেকে রোধ করতে কন্টেইনার চলাকালীন ওয়েক লক ধরে রাখুন</string>
+    <string name="tc4_settings_notification_permission_title">নোটিফিকেশন অনুমতি</string>
+    <string name="tc4_settings_notification_permission_desc">কন্টেইনার সচল রাখতে কন্টেইনার চলাকালীন একটি স্থায়ী নোটিফিকেশন প্রদর্শনের অনুমতি দিন</string>
 
     <!-- ==================== Help Page ==================== -->
     <string name="tc4_help_source_code_title">সোর্স কোড রিপোজিটরি</string>
@@ -298,6 +302,17 @@
     <string name="tc4_menu_file_permission">ফাইল অ্যাক্সেস অনুরোধ</string>
     <string name="tc4_menu_battery_optimization">ব্যাটারি অপ্টিমাইজেশন নিষ্ক্রিয়</string>
     <string name="tc4_menu_shortcuts">শর্টকাট</string>
+    <string name="tc4_menu_notification_permission">নোটিফিকেশন অনুমতি অনুরোধ করুন</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">কন্টেইনার স্ট্যাটাস</string>
+    <string name="tc4_notification_channel_desc">কন্টেইনার চলাকালীন একটি নোটিফিকেশন দেখায়</string>
+    <string name="tc4_notification_starting_title">কন্টেইনার চালু হচ্ছে: %1$s</string>
+    <string name="tc4_notification_running_title">কন্টেইনার চলছে: %1$s</string>
+    <string name="tc4_notification_running_text">কন্টেইনারে ফিরে যেতে ট্যাপ করুন</string>
+    <string name="tc4_notification_stop_action">থামুন</string>
+    <string name="tc4_notification_signal9_title">কন্টেইনারটি সিস্টেম দ্বারা বন্ধ করা হয়েছে</string>
+    <string name="tc4_notification_signal9_text">সমাধান দেখতে ট্যাপ করুন</string>
 
 
 </resources>

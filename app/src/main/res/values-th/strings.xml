@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">อนุญาตให้คอนเทนเนอร์เข้าถึงไฟล์ Android\nเมื่อใช้คอนเทนเนอร์ทางการ พื้นที่จัดเก็บ Android มักจะอยู่ที่ /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">แบตเตอรี่ไม่จำกัด</string>
     <string name="tc4_settings_battery_desc">ปิดการเพิ่มประสิทธิภาพแบตเตอรี่เพื่อป้องกันไม่ให้แอปถูกระบบปิด</string>
+    <string name="tc4_settings_keep_awake_title">คงสถานะตื่นตัว</string>
+    <string name="tc4_settings_keep_awake_desc">ยึด wake lock ไว้ขณะคอนเทนเนอร์ทำงานเพื่อป้องกันไม่ให้ CPU หลับ</string>
+    <string name="tc4_settings_notification_permission_title">สิทธิ์การแจ้งเตือน</string>
+    <string name="tc4_settings_notification_permission_desc">อนุญาตให้แสดงการแจ้งเตือนแบบถาวรขณะคอนเทนเนอร์ทำงานเพื่อรักษาให้คอนเทนเนอร์ยังทำงานอยู่</string>
     <string name="tc4_help_source_code_title">ที่เก็บซอร์สโค้ด</string>
     <string name="tc4_help_source_code_desc">ดูโค้ดทุกบรรทัด รับเอกสาร ให้ข้อเสนอแนะ และอื่นๆ</string>
     <string name="tc4_help_releases_title">หน้ารุ่น</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">ขอเข้าถึงไฟล์</string>
     <string name="tc4_menu_battery_optimization">ปิดการเพิ่มประสิทธิภาพแบตเตอรี่</string>
     <string name="tc4_menu_shortcuts">ทางลัด</string>
+    <string name="tc4_menu_notification_permission">ขอสิทธิ์การแจ้งเตือน</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">สถานะคอนเทนเนอร์</string>
+    <string name="tc4_notification_channel_desc">แสดงการแจ้งเตือนขณะที่คอนเทนเนอร์ทำงาน</string>
+    <string name="tc4_notification_starting_title">กำลังเริ่มคอนเทนเนอร์: %1$s</string>
+    <string name="tc4_notification_running_title">คอนเทนเนอร์กำลังทำงาน: %1$s</string>
+    <string name="tc4_notification_running_text">แตะเพื่อกลับไปที่คอนเทนเนอร์</string>
+    <string name="tc4_notification_stop_action">หยุด</string>
+    <string name="tc4_notification_signal9_title">คอนเทนเนอร์ถูกยุติโดยระบบ</string>
+    <string name="tc4_notification_signal9_text">แตะเพื่อดูวิธีแก้ไข</string>
 
 
 </resources>

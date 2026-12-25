@@ -95,6 +95,10 @@
     <string name="tc4_settings_manage_files_desc">컨테이너가 Android 파일에 접근하도록 허용\n공식 컨테이너 사용 시 Android 저장소는 일반적으로 /mnt/sdcard에 있습니다</string>
     <string name="tc4_settings_battery_title">배터리 제한 없음</string>
     <string name="tc4_settings_battery_desc">시스템에 의해 앱이 종료되는 것을 방지하기 위해 배터리 최적화 비활성화</string>
+    <string name="tc4_settings_keep_awake_title">절전 방지</string>
+    <string name="tc4_settings_keep_awake_desc">컨테이너가 실행되는 동안 웨이크 락을 유지하여 CPU가 절전 모드로 들어가는 것을 방지합니다</string>
+    <string name="tc4_settings_notification_permission_title">알림 권한</string>
+    <string name="tc4_settings_notification_permission_desc">컨테이너가 실행되는 동안 상시 알림을 표시하여 컨테이너가 계속 실행되도록 허용합니다</string>
 
     <string name="tc4_help_source_code_title">소스 코드 저장소</string>
     <string name="tc4_help_source_code_desc">모든 코드를 확인하세요. 문서, 피드백 등을 받을 수 있습니다.</string>
@@ -261,6 +265,17 @@
     <string name="tc4_menu_file_permission">파일 접근 요청</string>
     <string name="tc4_menu_battery_optimization">배터리 최적화 비활성화</string>
     <string name="tc4_menu_shortcuts">바로가기</string>
+    <string name="tc4_menu_notification_permission">알림 권한 요청</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">컨테이너 상태</string>
+    <string name="tc4_notification_channel_desc">컨테이너가 실행되는 동안 알림을 표시합니다</string>
+    <string name="tc4_notification_starting_title">컨테이너 시작 중: %1$s</string>
+    <string name="tc4_notification_running_title">컨테이너 실행 중: %1$s</string>
+    <string name="tc4_notification_running_text">탭하여 컨테이너로 돌아가기</string>
+    <string name="tc4_notification_stop_action">중지</string>
+    <string name="tc4_notification_signal9_title">컨테이너가 시스템에 의해 종료되었습니다</string>
+    <string name="tc4_notification_signal9_text">탭하여 해결 방법 보기</string>
 
 
 </resources>

@@ -85,6 +85,10 @@
     <string name="tc4_settings_manage_files_desc">கொள்கலன் Android கோப்புகளை அணுக அனுமதி\nஅதிகாரப்பூர்வ கொள்கலன்களைப் பயன்படுத்தும்போது, Android சேமிப்பகம் வழக்கமாக /mnt/sdcard-இல் இருக்கும்</string>
     <string name="tc4_settings_battery_title">மின்கலம் வரம்பற்றது</string>
     <string name="tc4_settings_battery_desc">செயலி கணினியால் கொல்லப்படுவதைத் தடுக்க மின்கல உகப்பாக்கத்தை முடக்கு</string>
+    <string name="tc4_settings_keep_awake_title">விழிப்புடன் வை</string>
+    <string name="tc4_settings_keep_awake_desc">CPU தூங்குவதைத் தடுக்க கொள்கலன் இயங்கும் போது வேக் லாக் வைத்திருக்கும்</string>
+    <string name="tc4_settings_notification_permission_title">அறிவிப்பு அனுமதி</string>
+    <string name="tc4_settings_notification_permission_desc">கொள்கலனை உயிர்ப்புடன் வைக்க கொள்கலன் இயங்கும் போது நிரந்தர அறிவிப்பைக் காட்ட அனுமதிக்கவும்</string>
     <string name="tc4_help_source_code_title">மூலக் குறியீட்டு களஞ்சியம்</string>
     <string name="tc4_help_source_code_desc">ஒவ்வொரு குறியீட்டு வரியையும் பார்க்கவும். ஆவணங்களைப் பெறவும், கருத்து தெரிவிக்கவும் மேலும் பல.</string>
     <string name="tc4_help_releases_title">வெளியீட்டுப் பக்கம்</string>
@@ -225,6 +229,17 @@
     <string name="tc4_menu_file_permission">கோப்பு அணுகலைக் கோரு</string>
     <string name="tc4_menu_battery_optimization">மின்கல உகப்பாக்கத்தை முடக்கு</string>
     <string name="tc4_menu_shortcuts">குறுக்குவழிகள்</string>
+    <string name="tc4_menu_notification_permission">அறிவிப்பு அனுமதி கோரு</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">கொள்கலன் நிலை</string>
+    <string name="tc4_notification_channel_desc">கொள்கலன் இயங்கும் போது அறிவிப்பைக் காட்டுகிறது</string>
+    <string name="tc4_notification_starting_title">கொள்கலனைத் தொடங்குகிறது: %1$s</string>
+    <string name="tc4_notification_running_title">கொள்கலன் இயங்குகிறது: %1$s</string>
+    <string name="tc4_notification_running_text">கொள்கலனுக்குத் திரும்பத் தட்டவும்</string>
+    <string name="tc4_notification_stop_action">நிறுத்து</string>
+    <string name="tc4_notification_signal9_title">கொள்கலன் கணினியால் முடிக்கப்பட்டது</string>
+    <string name="tc4_notification_signal9_text">தீர்வைக் காணத் தட்டவும்</string>
 
 
 </resources>

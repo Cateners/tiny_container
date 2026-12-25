@@ -32,8 +32,10 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.viewpager2.adapter.FragmentStateAdapter
 import androidx.viewpager2.widget.ViewPager2
+import com.fct.tc4.GuiNavigationEvent
 import com.fct.tc4.R
 import com.fct.tc4.databinding.Tc4FragmentContainerMainBinding
+import com.fct.tc4.ui.main.MainActivity
 import com.fct.tc4.ui.main.MainViewModel
 import com.fct.tc4.ui.misc.ConfirmDialogFragment
 import com.fct.tc4.ui.misc.setCurrentItemWithFixedDuration
@@ -196,8 +198,7 @@ class ContainerMainFragment : Fragment() {
         }
 
         // 拦截返回键：弹出确认对话框
-        val exitRequestKey = "confirm_exit_container"
-        childFragmentManager.setFragmentResultListener(exitRequestKey, viewLifecycleOwner) { _, bundle ->
+        childFragmentManager.setFragmentResultListener(EXIT_REQUEST_KEY, viewLifecycleOwner) { _, bundle ->
             if (bundle.getBoolean("confirmed")) {
                 viewModel.exitContainer()
                 mainViewModel.navigateTo(MainViewModel.Screen.ContainerManage)
@@ -207,16 +208,27 @@ class ContainerMainFragment : Fragment() {
             if (mainViewModel.isTerminalOpen.value) {
                 mainViewModel.closeTerminal()
             } else {
-                ConfirmDialogFragment.show(
-                    childFragmentManager,
-                    exitRequestKey,
-                    title = getString(R.string.tc4_dialog_exit_title),
-                    message = getString(R.string.tc4_dialog_exit_message),
-                    positiveText = getString(R.string.tc4_btn_ok),
-                    negativeText = getString(R.string.tc4_btn_cancel)
-                )
+                showExitConfirmDialog()
             }
         }
+        if ((requireActivity() as? MainActivity)?.consumePendingExitConfirm() == true) {
+            binding.root.post { showExitConfirmDialog() }
+        }
+    }
+
+    /** 弹出退出容器确认框（返回键与通知停止动作共用） */
+    fun showExitConfirmDialog() {
+        if (!isAdded || view == null) return
+        val fragmentManager = childFragmentManager
+        if (fragmentManager.findFragmentByTag(EXIT_DIALOG_TAG) != null) return
+        ConfirmDialogFragment.show(
+            fragmentManager,
+            EXIT_REQUEST_KEY,
+            title = getString(R.string.tc4_dialog_exit_title),
+            message = getString(R.string.tc4_dialog_exit_message),
+            positiveText = getString(R.string.tc4_btn_ok),
+            negativeText = getString(R.string.tc4_btn_cancel)
+        )
     }
 
     /** 由 Activity 菜单栏调用，进入容器的图形界面 */
@@ -267,5 +279,10 @@ class ContainerMainFragment : Fragment() {
         R.id.settings -> 2
         R.id.help -> 3
         else -> null
+    }
+
+    companion object {
+        private const val EXIT_REQUEST_KEY = "confirm_exit_container"
+        private const val EXIT_DIALOG_TAG = "confirm_$EXIT_REQUEST_KEY"
     }
 }

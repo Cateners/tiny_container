@@ -95,6 +95,10 @@
     <string name="tc4_settings_manage_files_desc">Permitir que o contedor acceda aos ficheiros de Android\nCos contedores oficiais, o almacenamento de Android adoita estar en /mnt/sdcard</string>
     <string name="tc4_settings_battery_title">Batería sen restricións</string>
     <string name="tc4_settings_battery_desc">Desactivar a optimización da batería para evitar que o sistema peche a aplicación</string>
+    <string name="tc4_settings_keep_awake_title">Manter esperto</string>
+    <string name="tc4_settings_keep_awake_desc">Mantén un bloqueo de vixilia (wake lock) mentres o contedor está en execución para evitar que a CPU durma</string>
+    <string name="tc4_settings_notification_permission_title">Permiso de notificacións</string>
+    <string name="tc4_settings_notification_permission_desc">Permite mostrar unha notificación persistente mentres o contedor está en execución para mantelo activo</string>
 
     <string name="tc4_help_source_code_title">Repositorio de código fonte</string>
     <string name="tc4_help_source_code_desc">Mira cada liña de código. Obtén documentación, dá comentarios e máis.</string>
@@ -261,6 +265,17 @@
     <string name="tc4_menu_file_permission">Solicitar acceso a ficheiros</string>
     <string name="tc4_menu_battery_optimization">Desactivar optimización da batería</string>
     <string name="tc4_menu_shortcuts">Atallos</string>
+    <string name="tc4_menu_notification_permission">Solicitar permiso de notificacións</string>
+
+    <!-- ==================== Notifications ==================== -->
+    <string name="tc4_notification_channel_name">Estado do contedor</string>
+    <string name="tc4_notification_channel_desc">Mostra unha notificación mentres un contedor está en execución</string>
+    <string name="tc4_notification_starting_title">Iniciando o contedor: %1$s</string>
+    <string name="tc4_notification_running_title">Contedor en execución: %1$s</string>
+    <string name="tc4_notification_running_text">Toca para volver ao contedor</string>
+    <string name="tc4_notification_stop_action">Deter</string>
+    <string name="tc4_notification_signal9_title">O contedor foi terminado polo sistema</string>
+    <string name="tc4_notification_signal9_text">Toca para ver a solución</string>
 
 
 </resources>
