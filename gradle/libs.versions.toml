@@ -16,7 +16,7 @@ blurview = "version-3.2.0"
 snakeyaml = "2.6"
 coil = "2.7.0"
 avnc = "030e6c032e"
-termuxX11 = "21159a1405"
+termuxX11 = "9e1b226be8"
 coreAnimation = "1.0.0"
 terminalLib = "e7a15b7877"
 

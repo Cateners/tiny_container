@@ -152,7 +152,7 @@ class ContainerMainFragment : Fragment() {
                         }
                         is GuiNavigationEvent.OpenX11 -> {
                             val intent = Intent(requireContext(), com.termux.x11.MainActivity::class.java)
-                            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_REORDER_TO_FRONT)
+                            intent.addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT)
                             requireContext().startActivity(intent)
                         }
                     }

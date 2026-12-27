@@ -27,7 +27,6 @@ import com.fct.tc4.ui.misc.ConfigManager
 import com.fct.tc4.ui.misc.Global
 import com.fct.tc4.ui.page.Signal9Activity
 import com.offsec.nhterm.backend.TerminalSession
-import com.termux.x11.CmdEntryPointService
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -47,6 +46,7 @@ import java.io.File
 import java.net.BindException
 import java.net.DatagramSocket
 import java.net.ServerSocket
+import java.util.concurrent.TimeUnit
 
 sealed interface ContainerRunState {
     data object Idle : ContainerRunState
@@ -101,7 +101,7 @@ object ContainerManager {
     private var startJob: Job? = null
     private var currentConfig: Map<String, Any>? = null
     private var activeSession: TerminalSession? = null
-    private var xserverStarted = false
+    private var xserverProcess: Process? = null
     private var wakeLock: PowerManager.WakeLock? = null
 
     val isAppVisible: Boolean
@@ -428,36 +428,84 @@ object ContainerManager {
     }
 
     private fun launchXServer(xserverArgs: List<String>, code: String) {
-        xserverStarted = true
         val app = Global.appContext
-        val envKeys = arrayOf(
-            "TMPDIR", "XKB_CONFIG_ROOT",
-            "TERMUX_X11_OVERRIDE_PACKAGE"
-        )
-        val envVals = arrayOf(
-            "${app.filesDir.absolutePath}/tmp",
-            "${app.dataDir.absolutePath}/$code/usr/share/X11/xkb",
-            app.packageName
-        )
-        app.startService(Intent(app, CmdEntryPointService::class.java).apply {
-            action = CmdEntryPointService.ACTION_START
-            putExtra(CmdEntryPointService.EXTRA_ARGS, xserverArgs.toTypedArray())
-            putExtra(CmdEntryPointService.EXTRA_ENV_KEYS, envKeys)
-            putExtra(CmdEntryPointService.EXTRA_ENV_VALUES, envVals)
-        })
+        val nativeDir = app.applicationInfo.nativeLibraryDir
+        val loader = File(nativeDir, "lib__bin__x11_loader__.so")
+        if (!loader.isFile) {
+            Log.e(TAG, "x11: loader not found: ${loader.absolutePath}")
+            return
+        }
+        if (xserverProcess?.isAlive == true) {
+            Log.w(TAG, "x11: loader already running, skipping launch")
+            return
+        }
+
+        val libXlorie = File(nativeDir, "libXlorie.so")
+        val logFile = File(app.filesDir, "x11-loader.log")
+        val tmpDir = File(app.filesDir, "tmp")
+        tmpDir.mkdirs()
+        // Use upstream's default app_process entry point (CmdEntryPoint) instead of the
+        // native loader transport; the X server then runs with ART like upstream normally does.
+        val transport = "app_process"
+        val process = try {
+            ProcessBuilder(listOf(loader.absolutePath) + xserverArgs)
+                .directory(app.filesDir)
+                .redirectErrorStream(true)
+                .redirectOutput(ProcessBuilder.Redirect.appendTo(logFile))
+                .apply {
+                    environment().apply {
+                        put("TMPDIR", tmpDir.absolutePath)
+                        put("XKB_CONFIG_ROOT", "${app.dataDir.absolutePath}/$code/usr/share/X11/xkb")
+                        put("HOME", app.filesDir.absolutePath)
+                        put("TERMUX_X11_APK", app.applicationInfo.sourceDir)
+                        put("TERMUX_X11_PACKAGE", app.packageName)
+                        put("TERMUX_X11_TRANSPORT", transport)
+                        put("TERMUX_X11_LORIE_LIB", libXlorie.absolutePath)
+                        put("TERMUX_X11_NO_DMABUF_IMPORT", "1")
+                    }
+                }
+                .start()
+        } catch (e: Exception) {
+            Log.e(TAG, "x11: failed to start loader", e)
+            return
+        }
+        xserverProcess = process
+        Log.i(TAG, "x11: loader started, transport=$transport")
+        scope.launch {
+            val exitCode = withContext(Dispatchers.IO) {
+                try {
+                    process.waitFor()
+                } catch (_: InterruptedException) {
+                    -1
+                }
+            }
+            Log.i(TAG, "x11: loader exited with code $exitCode")
+            if (xserverProcess === process) {
+                xserverProcess = null
+            }
+        }
     }
 
     private fun killXServer() {
-        if (xserverStarted) {
+        val process = xserverProcess
+        xserverProcess = null
+        if (process == null) return
+        try {
+            process.destroy()
+        } catch (e: Exception) {
+            Log.w(TAG, "x11: failed to destroy loader", e)
+        }
+        scope.launch {
             try {
-                val app = Global.appContext
-                app.startService(Intent(app, CmdEntryPointService::class.java).apply {
-                    action = CmdEntryPointService.ACTION_STOP
-                })
+                if (!withContext(Dispatchers.IO) { process.waitFor(1, TimeUnit.SECONDS) }) {
+                    process.destroyForcibly()
+                }
             } catch (e: Exception) {
-                Log.w(TAG, "Failed to stop X server", e)
+                Log.w(TAG, "x11: failed to stop loader cleanly", e)
+                try {
+                    process.destroyForcibly()
+                } catch (_: Exception) {}
             }
-            xserverStarted = false
         }
     }
 
