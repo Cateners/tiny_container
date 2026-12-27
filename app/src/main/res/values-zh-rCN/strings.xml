@@ -112,6 +112,8 @@
     <string name="tc4_settings_battery_desc">关闭电池优化，防止软件被系统杀死</string>
     <string name="tc4_settings_keep_awake_title">保持唤醒</string>
     <string name="tc4_settings_keep_awake_desc">容器运行期间持有唤醒锁，防止 CPU 休眠</string>
+    <string name="tc4_settings_local_network_permission_title">本地网络权限</string>
+    <string name="tc4_settings_local_network_permission_desc">允许局域网内的其他设备访问本应用提供的服务（如 Web、SSH）</string>
     <string name="tc4_settings_notification_permission_title">通知权限</string>
     <string name="tc4_settings_notification_permission_desc">允许在容器运行时显示常驻通知以保活</string>
 
@@ -196,6 +198,8 @@
     <!-- ==================== Permissions ==================== -->
     <string name="tc4_permission_file_granted">已获得文件管理权限</string>
     <string name="tc4_permission_file_denied">文件管理权限被拒绝</string>
+    <string name="tc4_permission_local_network_granted">已获得本地网络权限</string>
+    <string name="tc4_permission_local_network_denied">本地网络权限被拒绝</string>
 
     <!-- ==================== Signal 9 Page ==================== -->
     <string name="tc4_signal9_title">发生了什么？</string>

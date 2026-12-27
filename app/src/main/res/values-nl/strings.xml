@@ -92,6 +92,8 @@
     <string name="tc4_settings_battery_desc">Batterijoptimalisatie uitschakelen om te voorkomen dat de app door het systeem wordt beëindigd</string>
     <string name="tc4_settings_keep_awake_title">Wakker houden</string>
     <string name="tc4_settings_keep_awake_desc">Houdt een wake-lock vast terwijl de container draait om te voorkomen dat de CPU in slaapstand gaat</string>
+    <string name="tc4_settings_local_network_permission_title">Toestemming voor lokaal netwerk</string>
+    <string name="tc4_settings_local_network_permission_desc">Sta andere apparaten op het lokale netwerk toe toegang te krijgen tot services die deze app aanbiedt (bijv. Web, SSH)</string>
     <string name="tc4_settings_notification_permission_title">Toestemming voor meldingen</string>
     <string name="tc4_settings_notification_permission_desc">Sta toe dat een permanente melding wordt weergegeven terwijl de container draait om deze actief te houden</string>
     <string name="tc4_help_source_code_title">Broncode-repository</string>
@@ -156,6 +158,8 @@
     <string name="tc4_shortcut_another_running">Andere container draait, opdracht genegeerd</string>
     <string name="tc4_permission_file_granted">Bestandsbeheertoestemming verleend</string>
     <string name="tc4_permission_file_denied">Bestandsbeheertoestemming geweigerd</string>
+    <string name="tc4_permission_local_network_granted">Toestemming voor lokaal netwerk verleend</string>
+    <string name="tc4_permission_local_network_denied">Toestemming voor lokaal netwerk geweigerd</string>
     <string name="tc4_signal9_title">Wat is er gebeurd?</string>
     <string name="tc4_signal9_description">Terminal abnormaal beëindigd met foutcode 9. Dit wordt veroorzaakt door Android 12+ die kindprocessen beperkt. U moet deze beperking handmatig uitschakelen.</string>
     <string name="tc4_signal9_tool_hint">U kunt deze tools gebruiken om het te repareren:</string>

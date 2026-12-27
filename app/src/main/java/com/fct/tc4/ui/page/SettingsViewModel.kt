@@ -159,6 +159,15 @@ class SettingsViewModel(
                 isChecked = Global.autoCheckUpdate
             )
         )
+        if (Build.VERSION.SDK_INT >= 37) {
+            items.add(
+                ActionSetting(
+                    id = "local_network_permission",
+                    titleRes = R.string.tc4_settings_local_network_permission_title,
+                    descriptionRes = R.string.tc4_settings_local_network_permission_desc
+                )
+            )
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             items.add(
                 ActionSetting(

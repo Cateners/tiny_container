@@ -103,6 +103,8 @@
     <string name="tc4_settings_battery_desc">Désactiver l\'optimisation de la batterie pour empêcher l\'application d\'être tuée par le système</string>
     <string name="tc4_settings_keep_awake_title">Garder l\'appareil éveillé</string>
     <string name="tc4_settings_keep_awake_desc">Maintient un verrou d\'éveil (wake lock) pendant l\'exécution du conteneur pour empêcher la mise en veille du CPU</string>
+    <string name="tc4_settings_local_network_permission_title">Permission du réseau local</string>
+    <string name="tc4_settings_local_network_permission_desc">Autoriser les autres appareils du réseau local à accéder aux services fournis par cette application (p. ex. Web, SSH)</string>
     <string name="tc4_settings_notification_permission_title">Permission des notifications</string>
     <string name="tc4_settings_notification_permission_desc">Autoriser l\'affichage d\'une notification persistante pendant l\'exécution du conteneur pour le maintenir actif</string>
 
@@ -177,6 +179,8 @@
 
     <string name="tc4_permission_file_granted">Permission de gestion de fichiers accordée</string>
     <string name="tc4_permission_file_denied">Permission de gestion de fichiers refusée</string>
+    <string name="tc4_permission_local_network_granted">Permission du réseau local accordée</string>
+    <string name="tc4_permission_local_network_denied">Permission du réseau local refusée</string>
 
     <string name="tc4_signal9_title">Que s\'est-il passé ?</string>
     <string name="tc4_signal9_description">Le terminal s\'est terminé anormalement avec le code d\'erreur 9. Ceci est dû à la limitation des processus enfants par Android 12+. Vous devez désactiver manuellement cette limite.</string>

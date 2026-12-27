@@ -102,6 +102,8 @@
     <string name="tc4_settings_battery_desc">Nonaktifkan optimasi baterai untuk mencegah aplikasi dimatikan oleh sistem</string>
     <string name="tc4_settings_keep_awake_title">Tetap Terjaga</string>
     <string name="tc4_settings_keep_awake_desc">Tahan wake lock saat kontainer berjalan untuk mencegah CPU tidur</string>
+    <string name="tc4_settings_local_network_permission_title">Izin Jaringan Lokal</string>
+    <string name="tc4_settings_local_network_permission_desc">Izinkan perangkat lain di jaringan lokal mengakses layanan yang disediakan aplikasi ini (mis. Web, SSH)</string>
     <string name="tc4_settings_notification_permission_title">Izin Notifikasi</string>
     <string name="tc4_settings_notification_permission_desc">Izinkan notifikasi persisten ditampilkan saat kontainer berjalan agar tetap aktif</string>
 
@@ -176,6 +178,8 @@
 
     <string name="tc4_permission_file_granted">Izin manajemen file diberikan</string>
     <string name="tc4_permission_file_denied">Izin manajemen file ditolak</string>
+    <string name="tc4_permission_local_network_granted">Izin jaringan lokal diberikan</string>
+    <string name="tc4_permission_local_network_denied">Izin jaringan lokal ditolak</string>
 
     <string name="tc4_signal9_title">Apa yang terjadi?</string>
     <string name="tc4_signal9_description">Terminal berakhir tidak normal dengan kode kesalahan 9. Ini disebabkan oleh Android 12+ yang membatasi proses anak. Anda perlu menonaktifkan batasan ini secara manual.</string>

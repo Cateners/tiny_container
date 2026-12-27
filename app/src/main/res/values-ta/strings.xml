@@ -92,6 +92,8 @@
     <string name="tc4_settings_battery_desc">செயலி கணினியால் கொல்லப்படுவதைத் தடுக்க மின்கல உகப்பாக்கத்தை முடக்கு</string>
     <string name="tc4_settings_keep_awake_title">விழிப்புடன் வை</string>
     <string name="tc4_settings_keep_awake_desc">CPU தூங்குவதைத் தடுக்க கொள்கலன் இயங்கும் போது வேக் லாக் வைத்திருக்கும்</string>
+    <string name="tc4_settings_local_network_permission_title">உள்ளூர் நெட்வொர்க் அனுமதி</string>
+    <string name="tc4_settings_local_network_permission_desc">உள்ளூர் நெட்வொர்க்கில் உள்ள மற்ற சாதனங்கள் இந்தச் செயலி வழங்கும் சேவைகளை (எ.கா. Web, SSH) அணுக அனுமதிக்கவும்</string>
     <string name="tc4_settings_notification_permission_title">அறிவிப்பு அனுமதி</string>
     <string name="tc4_settings_notification_permission_desc">கொள்கலனை உயிர்ப்புடன் வைக்க கொள்கலன் இயங்கும் போது நிரந்தர அறிவிப்பைக் காட்ட அனுமதிக்கவும்</string>
     <string name="tc4_help_source_code_title">மூலக் குறியீட்டு களஞ்சியம்</string>
@@ -156,6 +158,8 @@
     <string name="tc4_shortcut_another_running">மற்றொரு கொள்கலன் இயங்குகிறது, கட்டளை புறக்கணிக்கப்பட்டது</string>
     <string name="tc4_permission_file_granted">கோப்பு மேலாண்மை அனுமதி வழங்கப்பட்டது</string>
     <string name="tc4_permission_file_denied">கோப்பு மேலாண்மை அனுமதி மறுக்கப்பட்டது</string>
+    <string name="tc4_permission_local_network_granted">உள்ளூர் நெட்வொர்க் அனுமதி வழங்கப்பட்டது</string>
+    <string name="tc4_permission_local_network_denied">உள்ளூர் நெட்வொர்க் அனுமதி மறுக்கப்பட்டது</string>
     <string name="tc4_signal9_title">என்ன நடந்தது?</string>
     <string name="tc4_signal9_description">முனையம் பிழை குறியீடு 9 உடன் அசாதாரணமாக முடிந்தது. இது Android 12+ குழந்தை செயல்முறைகளை கட்டுப்படுத்துவதால் ஏற்படுகிறது. இந்த வரம்பை கைமுறையாக முடக்க வேண்டும்.</string>
     <string name="tc4_signal9_tool_hint">சரிசெய்ய இந்தக் கருவிகளைப் பயன்படுத்தலாம்:</string>

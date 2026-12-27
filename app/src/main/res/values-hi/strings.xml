@@ -102,6 +102,8 @@
     <string name="tc4_settings_battery_desc">ऐप को सिस्टम द्वारा मारे जाने से रोकने के लिए बैटरी ऑप्टिमाइज़ेशन अक्षम करें</string>
     <string name="tc4_settings_keep_awake_title">जागृत रखें</string>
     <string name="tc4_settings_keep_awake_desc">CPU को स्लीप होने से रोकने के लिए कंटेनर चलने के दौरान वेक लॉक रखें</string>
+    <string name="tc4_settings_local_network_permission_title">स्थानीय नेटवर्क अनुमति</string>
+    <string name="tc4_settings_local_network_permission_desc">स्थानीय नेटवर्क पर अन्य डिवाइस को इस ऐप द्वारा प्रदान की जाने वाली सेवाओं (जैसे Web, SSH) तक पहुँचने की अनुमति दें</string>
     <string name="tc4_settings_notification_permission_title">सूचना अनुमति</string>
     <string name="tc4_settings_notification_permission_desc">कंटेनर को सक्रिय रखने के लिए कंटेनर चलने के दौरान एक स्थायी सूचना दिखाने की अनुमति दें</string>
 
@@ -176,6 +178,8 @@
 
     <string name="tc4_permission_file_granted">फ़ाइल प्रबंधन अनुमति प्रदान की गई</string>
     <string name="tc4_permission_file_denied">फ़ाइल प्रबंधन अनुमति अस्वीकृत</string>
+    <string name="tc4_permission_local_network_granted">स्थानीय नेटवर्क अनुमति दी गई</string>
+    <string name="tc4_permission_local_network_denied">स्थानीय नेटवर्क अनुमति अस्वीकृत</string>
 
     <string name="tc4_signal9_title">क्या हुआ?</string>
     <string name="tc4_signal9_description">टर्मिनल त्रुटि कोड ९ के साथ असामान्य रूप से समाप्त हुआ। यह Android 12+ द्वारा चाइल्ड प्रोसेस को सीमित करने के कारण हुआ है। आपको मैन्युअल रूप से इस सीमा को अक्षम करना होगा।</string>

@@ -19,6 +19,7 @@ package com.fct.tc4.ui.page
 
 import android.Manifest
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -26,6 +27,7 @@ import android.provider.Settings
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.lifecycleScope
@@ -66,6 +68,18 @@ class SettingsFragment : Fragment() {
         } else {
             Snackbar.make(binding.root, getString(R.string.tc4_permission_file_denied), Snackbar.LENGTH_SHORT).show()
         }
+    }
+
+    /** Android 17+: 运行时请求 ACCESS_LOCAL_NETWORK */
+    private val requestLocalNetworkPermission = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        val msgRes = if (granted) {
+            R.string.tc4_permission_local_network_granted
+        } else {
+            R.string.tc4_permission_local_network_denied
+        }
+        Snackbar.make(binding.root, msgRes, Snackbar.LENGTH_SHORT).show()
     }
 
     override fun onCreateView(
@@ -138,6 +152,22 @@ class SettingsFragment : Fragment() {
                         putExtra(Settings.EXTRA_APP_PACKAGE, requireContext().packageName)
                     }
                 )
+            }
+            "local_network_permission" -> {
+                if (Build.VERSION.SDK_INT < 37) return
+                val granted = ContextCompat.checkSelfPermission(
+                    requireContext(),
+                    Manifest.permission.ACCESS_LOCAL_NETWORK
+                ) == PackageManager.PERMISSION_GRANTED
+                if (granted) {
+                    Snackbar.make(
+                        binding.root,
+                        R.string.tc4_permission_local_network_granted,
+                        Snackbar.LENGTH_SHORT
+                    ).show()
+                } else {
+                    requestLocalNetworkPermission.launch(Manifest.permission.ACCESS_LOCAL_NETWORK)
+                }
             }
         }
     }

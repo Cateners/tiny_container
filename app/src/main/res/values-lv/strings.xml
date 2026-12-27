@@ -93,6 +93,8 @@
     <string name="tc4_settings_battery_desc">Atspējot akumulatora optimizāciju, lai novērstu, ka sistēma iznīcina lietotni</string>
     <string name="tc4_settings_keep_awake_title">Saglabāt nomodā</string>
     <string name="tc4_settings_keep_awake_desc">Konteinera darbības laikā turēt pamošanās slēdzeni (wake lock), lai novērstu CPU aizmigšanu</string>
+    <string name="tc4_settings_local_network_permission_title">Vietējā tīkla atļauja</string>
+    <string name="tc4_settings_local_network_permission_desc">Atļaut citām ierīcēm vietējā tīklā piekļūt šīs lietotnes sniegtajiem pakalpojumiem (piem., Web, SSH)</string>
     <string name="tc4_settings_notification_permission_title">Paziņojumu atļauja</string>
     <string name="tc4_settings_notification_permission_desc">Atļaut rādīt pastāvīgu paziņojumu konteinera darbības laikā, lai saglabātu tā darbību</string>
     <string name="tc4_help_source_code_title">Pirmkoda repozitorijs</string>
@@ -157,6 +159,8 @@
     <string name="tc4_shortcut_another_running">Cits konteiners darbojas, komanda ignorēta</string>
     <string name="tc4_permission_file_granted">Failu pārvaldības atļauja piešķirta</string>
     <string name="tc4_permission_file_denied">Failu pārvaldības atļauja atteikta</string>
+    <string name="tc4_permission_local_network_granted">Vietējā tīkla atļauja piešķirta</string>
+    <string name="tc4_permission_local_network_denied">Vietējā tīkla atļauja atteikta</string>
     <string name="tc4_signal9_title">Kas notika?</string>
     <string name="tc4_signal9_description">Terminālis tika neparasti pārtraukts ar kļūdas kodu 9. To izraisa Android 12+ bērnprocesu ierobežošana. Jums ir manuāli jāatspējo šis ierobežojums.</string>
     <string name="tc4_signal9_tool_hint">Varat izmantot šos rīkus, lai labotu:</string>

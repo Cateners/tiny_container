@@ -92,6 +92,8 @@
     <string name="tc4_settings_battery_desc">Wyłącz optymalizację baterii, aby zapobiec zabiciu aplikacji przez system</string>
     <string name="tc4_settings_keep_awake_title">Nie usypiaj</string>
     <string name="tc4_settings_keep_awake_desc">Utrzymuje blokadę wybudzania (wake lock) podczas działania kontenera, aby zapobiec uśpieniu CPU</string>
+    <string name="tc4_settings_local_network_permission_title">Uprawnienie do sieci lokalnej</string>
+    <string name="tc4_settings_local_network_permission_desc">Zezwól innym urządzeniom w sieci lokalnej na dostęp do usług świadczonych przez tę aplikację (np. Web, SSH)</string>
     <string name="tc4_settings_notification_permission_title">Uprawnienie do powiadomień</string>
     <string name="tc4_settings_notification_permission_desc">Zezwól na wyświetlanie stałego powiadomienia podczas działania kontenera, aby pozostał aktywny</string>
     <string name="tc4_help_source_code_title">Repozytorium kodu źródłowego</string>
@@ -156,6 +158,8 @@
     <string name="tc4_shortcut_another_running">Inny kontener jest uruchomiony, polecenie zignorowane</string>
     <string name="tc4_permission_file_granted">Uprawnienie do zarządzania plikami przyznane</string>
     <string name="tc4_permission_file_denied">Uprawnienie do zarządzania plikami odrzucone</string>
+    <string name="tc4_permission_local_network_granted">Przyznano uprawnienie do sieci lokalnej</string>
+    <string name="tc4_permission_local_network_denied">Odmówiono uprawnienia do sieci lokalnej</string>
     <string name="tc4_signal9_title">Co się stało?</string>
     <string name="tc4_signal9_description">Terminal został nieprawidłowo zakończony z kodem błędu 9. Jest to spowodowane ograniczeniem procesów potomnych w Android 12+. Musisz ręcznie wyłączyć to ograniczenie.</string>
     <string name="tc4_signal9_tool_hint">Możesz użyć tych narzędzi do naprawy:</string>

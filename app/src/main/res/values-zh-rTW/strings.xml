@@ -102,6 +102,8 @@
     <string name="tc4_settings_battery_desc">關閉電池最佳化，防止軟體被系統殺死</string>
     <string name="tc4_settings_keep_awake_title">保持喚醒</string>
     <string name="tc4_settings_keep_awake_desc">容器執行期間持有喚醒鎖，防止 CPU 休眠</string>
+    <string name="tc4_settings_local_network_permission_title">區域網路權限</string>
+    <string name="tc4_settings_local_network_permission_desc">允許區域網路內的其他裝置存取本應用程式提供的服務（如 Web、SSH）</string>
     <string name="tc4_settings_notification_permission_title">通知權限</string>
     <string name="tc4_settings_notification_permission_desc">允許在容器執行時顯示常駐通知以保持運作</string>
 
@@ -176,6 +178,8 @@
 
     <string name="tc4_permission_file_granted">已取得檔案管理權限</string>
     <string name="tc4_permission_file_denied">檔案管理權限被拒絕</string>
+    <string name="tc4_permission_local_network_granted">已取得區域網路權限</string>
+    <string name="tc4_permission_local_network_denied">區域網路權限被拒絕</string>
 
     <string name="tc4_signal9_title">發生了什麼？</string>
     <string name="tc4_signal9_description">終端機異常終止，返回錯誤碼9。此錯誤是安卓12+系統限制子程序數量造成的，需要手動關閉限制。</string>

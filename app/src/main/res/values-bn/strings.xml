@@ -113,6 +113,8 @@
     <string name="tc4_settings_battery_desc">অ্যাপকে সিস্টেম দ্বারা কিল হওয়া থেকে রক্ষা করতে ব্যাটারি অপ্টিমাইজেশন নিষ্ক্রিয় করুন</string>
     <string name="tc4_settings_keep_awake_title">জাগ্রত রাখুন</string>
     <string name="tc4_settings_keep_awake_desc">CPU ঘুমানো থেকে রোধ করতে কন্টেইনার চলাকালীন ওয়েক লক ধরে রাখুন</string>
+    <string name="tc4_settings_local_network_permission_title">লোকাল নেটওয়ার্ক অনুমতি</string>
+    <string name="tc4_settings_local_network_permission_desc">লোকাল নেটওয়ার্কের অন্যান্য ডিভাইসকে এই অ্যাপের প্রদত্ত পরিষেবাগুলি (যেমন Web, SSH) অ্যাক্সেস করার অনুমতি দিন</string>
     <string name="tc4_settings_notification_permission_title">নোটিফিকেশন অনুমতি</string>
     <string name="tc4_settings_notification_permission_desc">কন্টেইনার সচল রাখতে কন্টেইনার চলাকালীন একটি স্থায়ী নোটিফিকেশন প্রদর্শনের অনুমতি দিন</string>
 
@@ -197,6 +199,8 @@
     <!-- ==================== Permissions ==================== -->
     <string name="tc4_permission_file_granted">ফাইল ব্যবস্থাপনা অনুমতি মঞ্জুর হয়েছে</string>
     <string name="tc4_permission_file_denied">ফাইল ব্যবস্থাপনা অনুমতি প্রত্যাখ্যাত হয়েছে</string>
+    <string name="tc4_permission_local_network_granted">লোকাল নেটওয়ার্ক অনুমতি দেওয়া হয়েছে</string>
+    <string name="tc4_permission_local_network_denied">লোকাল নেটওয়ার্ক অনুমতি প্রত্যাখ্যাত হয়েছে</string>
 
     <!-- ==================== Signal 9 Page ==================== -->
     <string name="tc4_signal9_title">কী হয়েছে?</string>

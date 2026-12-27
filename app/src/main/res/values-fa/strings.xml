@@ -103,6 +103,8 @@
     <string name="tc4_settings_battery_desc">غیرفعال کردن بهینه‌سازی باتری برای جلوگیری از کشته شدن برنامه توسط سیستم</string>
     <string name="tc4_settings_keep_awake_title">بیدار نگه داشتن</string>
     <string name="tc4_settings_keep_awake_desc">در طول اجرای کانتینر قفل بیدارباش (wake lock) را نگه می‌دارد تا از به خواب رفتن CPU جلوگیری کند</string>
+    <string name="tc4_settings_local_network_permission_title">مجوز شبکه محلی</string>
+    <string name="tc4_settings_local_network_permission_desc">اجازه دادن به دستگاه‌های دیگر در شبکه محلی برای دسترسی به سرویس‌های ارائه‌شده توسط این برنامه (مانند Web، SSH)</string>
     <string name="tc4_settings_notification_permission_title">مجوز اعلان</string>
     <string name="tc4_settings_notification_permission_desc">اجازه دادن به نمایش یک اعلان دائمی در طول اجرای کانتینر برای زنده نگه داشتن آن</string>
 
@@ -177,6 +179,8 @@
 
     <string name="tc4_permission_file_granted">مجوز مدیریت فایل اعطا شد</string>
     <string name="tc4_permission_file_denied">مجوز مدیریت فایل رد شد</string>
+    <string name="tc4_permission_local_network_granted">مجوز شبکه محلی داده شد</string>
+    <string name="tc4_permission_local_network_denied">مجوز شبکه محلی رد شد</string>
 
     <string name="tc4_signal9_title">چه اتفاقی افتاد؟</string>
     <string name="tc4_signal9_description">ترمینال به طور غیرعادی با کد خطای ۹ خاتمه یافت. این به دلیل محدودیت فرآیندهای فرزند در Android 12+ ایجاد شده است. باید این محدودیت را به صورت دستی غیرفعال کنید.</string>
