@@ -261,7 +261,8 @@ object Global {
                 ln -sf ${appContext.filesDir.absolutePath}/applib/libproot-loader-aarch64-5.1.107-68.so ${appContext.filesDir.absolutePath}/bootstrap/bin/loader
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__tar__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/tar
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__zstd__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/zstd
-                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__virgl_test_server_android__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/virgl_test_server
+                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__virgl_test_server__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/virgl_test_server_android
+                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__virgl_render_server__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/virgl_render_server
             """.trimIndent()
             val setupLibraries = """
                 mkdir -p ${appContext.filesDir.absolutePath}/bootstrap/lib
@@ -275,8 +276,8 @@ object Global {
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__lib__libzstd.so.1.5.7__.so ${appContext.filesDir.absolutePath}/bootstrap/lib/libzstd.so.1
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__lib__libz.so.1.3.2__.so ${appContext.filesDir.absolutePath}/bootstrap/lib/libz.so.1
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__lib__liblzma.so.5.8.3__.so ${appContext.filesDir.absolutePath}/bootstrap/lib/liblzma.so.5
-                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__opt__virglrenderer-android__lib__libvirglrenderer.so__.so ${appContext.filesDir.absolutePath}/bootstrap/lib/libvirglrenderer.so
-                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__opt__virglrenderer-android__lib__libepoxy.so__.so ${appContext.filesDir.absolutePath}/bootstrap/lib/libepoxy.so
+                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__lib__libvirglrenderer.so__.so ${appContext.filesDir.absolutePath}/bootstrap/lib/libvirglrenderer.so
+                ln -sf /system/lib64/libvulkan.so ${appContext.filesDir.absolutePath}/bootstrap/lib/libvulkan.so.1
             """.trimIndent()
 
             sendCommand("""
