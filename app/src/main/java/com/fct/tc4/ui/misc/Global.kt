@@ -214,8 +214,8 @@ object Global {
             export CACHE_DIR=$${appContext.filesDir.absolutePath}
             export PATH=$BIN_DIR:$PATH
             export LD_LIBRARY_PATH=$${appContext.filesDir.absolutePath}/bootstrap/lib:$LD_LIBRARY_PATH
-            export PROOT_LOADER=$${appContext.filesDir.absolutePath}/applib/libproot-loader-aarch64-5.1.107-68.so
-            export PROOT_LOADER_32=$${appContext.filesDir.absolutePath}/applib/libproot-loader32-aarch64-5.1.107-68.so
+            export PROOT_LOADER=$${appContext.filesDir.absolutePath}/applib/libproot-loader-aarch64.so
+            export PROOT_LOADER_32=$${appContext.filesDir.absolutePath}/applib/libproot-loader32-aarch64.so
             export PROOT_TMP_DIR=$CACHE_DIR/proot_tmp
             mkdir -p $CACHE_DIR/tmp
             mkdir -p $CACHE_DIR/run
@@ -256,9 +256,8 @@ object Global {
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__proot-classic__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/proot
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__proot-latest__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/proot-latest
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__proot-classic__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/proot-classic
-                ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__proot-classic-debug__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/proot-classic-debug
-                ln -sf ${appContext.filesDir.absolutePath}/applib/libproot-loader32-aarch64-5.1.107-68.so ${appContext.filesDir.absolutePath}/bootstrap/bin/loader32
-                ln -sf ${appContext.filesDir.absolutePath}/applib/libproot-loader-aarch64-5.1.107-68.so ${appContext.filesDir.absolutePath}/bootstrap/bin/loader
+                ln -sf ${appContext.filesDir.absolutePath}/applib/libproot-loader32-aarch64.so ${appContext.filesDir.absolutePath}/bootstrap/bin/loader32
+                ln -sf ${appContext.filesDir.absolutePath}/applib/libproot-loader-aarch64.so ${appContext.filesDir.absolutePath}/bootstrap/bin/loader
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__tar__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/tar
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__zstd__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/zstd
                 ln -sf ${appContext.filesDir.absolutePath}/applib/lib__bin__virgl_test_server__.so ${appContext.filesDir.absolutePath}/bootstrap/bin/virgl_test_server_android
